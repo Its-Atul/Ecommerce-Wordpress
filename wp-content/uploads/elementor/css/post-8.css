@@ -1,0 +1,11 @@
+.elementor-8 .elementor-element.elementor-element-68c34a6{--display:flex;--flex-direction:column;--container-widget-width:100%;--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;}.elementor-8 .elementor-element.elementor-element-2221a29{--spacer-size:25px;}.elementor-8 .elementor-element.elementor-element-b2a5e56{--display:flex;}.elementor-8 .elementor-element.elementor-element-4d368be{--spacer-size:25px;}/* Start custom CSS for container, class: .elementor-element-b2a5e56 */#checkout-page #place_order {
+    background: #FF8002;
+    color: #fff;
+    text-transform: uppercase;
+}
+#checkout-page a.showcoupon {
+    color: #FF8002;
+}
+#checkout-page a.woocommerce-privacy-policy-link {
+    color: #FF8002;
+}/* End custom CSS */

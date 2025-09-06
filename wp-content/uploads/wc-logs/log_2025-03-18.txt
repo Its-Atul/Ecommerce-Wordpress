@@ -1,0 +1,1149 @@
+[2025-03-18 11:18:52.497047] [info] Request/Response START
+[2025-03-18 11:18:52.497194] [info] Request START
+[2025-03-18 11:18:52.497212] [info] Request verb: POST
+[2025-03-18 11:18:52.497225] [info] Request endpoint: https://apis.sandbox.globalpay.com/ucp/accesstoken
+[2025-03-18 11:18:52.497239] [info] Request headers: 
+    0: 'x-gp-platform: wordpress;version=6.7.1;woocommerce;version=9.7.1'
+    1: 'x-gp-extension: globalpayments-woocommerce;version=1.12.1'
+    2: 'X-GP-Version: 2021-03-22'
+    3: 'Accept: application/json'
+    4: 'Accept-Encoding: gzip'
+    5: 'x-gp-sdk: php;version=8.0.1'
+    6: 'Content-Type: application/json'
+    7: 'Content-Length: 296'
+[2025-03-18 11:18:52.497443] [info] Request body: {"app_id":"UZFdWttexkMcxUOT3SWFdm3apeowUeAp","nonce":"2025-03-18T11:18:52+00:00","secret":"cbbd2921e1260aa0fba8dba527d297de4a9f2d1a62b7caa18d955963aaa8abd38ec7539fcfe76488929b8e956f69488b501030b6cc7b4640406dca6b247138e5","grant_type":"client_credentials","permissions":["PMT_POST_Create_Single"]}
+[2025-03-18 11:18:52.497458] [info] REQUEST END
+[2025-03-18 11:18:53.073470] [info] Response START
+[2025-03-18 11:18:53.073533] [info] Status code: 200
+[2025-03-18 11:18:53.073620] [info] Response body: 
+            {
+                "token" : "5NA0z2Db8RHAMDVA3hPqVZK4hXwm",
+                "type" : "Bearer",
+                "scope" : {
+                "merchant_id":"MER_7e3e2c7df34f42819b3edee31022ee3f",
+                "merchant_name":"Sandbox_merchant_3",
+                "accounts":[{"id":"TKA_b3a46f0f351f43cfad20acf5c32fea50","name":"tokenization","permissions":["PMT_POST_Create_Single"]}]
+                },
+                "app_id" : "UZFdWttexkMcxUOT3SWFdm3apeowUeAp",
+                "app_name" : "rotowash",
+                "time_created" : "2025-03-18T11:18:52.840Z",
+                "seconds_to_expire" : 86399,
+                "email" : "anupamsprinix@gmail.com"
+            }
+        
+[2025-03-18 11:18:53.073637] [info] Response END
+[2025-03-18 11:18:53.073649] [info] Request/Response END
+[2025-03-18 11:18:53.073662] [info] =============================================
+[2025-03-18 11:18:55.206224] [info] Request/Response START
+[2025-03-18 11:18:55.206342] [info] Request START
+[2025-03-18 11:18:55.206353] [info] Request verb: POST
+[2025-03-18 11:18:55.206362] [info] Request endpoint: https://apis.sandbox.globalpay.com/ucp/accesstoken
+[2025-03-18 11:18:55.206368] [info] Request headers: 
+    0: 'x-gp-platform: wordpress;version=6.7.1;woocommerce;version=9.7.1'
+    1: 'x-gp-extension: globalpayments-woocommerce;version=1.12.1'
+    2: 'X-GP-Version: 2021-03-22'
+    3: 'Accept: application/json'
+    4: 'Accept-Encoding: gzip'
+    5: 'x-gp-sdk: php;version=8.0.1'
+    6: 'Content-Type: application/json'
+    7: 'Content-Length: 296'
+[2025-03-18 11:18:55.206525] [info] Request body: {"app_id":"UZFdWttexkMcxUOT3SWFdm3apeowUeAp","nonce":"2025-03-18T11:18:55+00:00","secret":"dba8577f200b48cb1332f299294b368d56a1c8aabb1141f42f0745b1cc5f4d0628192c3e7da156e3df45a90f2a8df177cab9b696bfe524950e58d2eddc0eabd1","grant_type":"client_credentials","permissions":["PMT_POST_Create_Single"]}
+[2025-03-18 11:18:55.206543] [info] REQUEST END
+[2025-03-18 11:18:55.512650] [info] Response START
+[2025-03-18 11:18:55.512720] [info] Status code: 200
+[2025-03-18 11:18:55.512803] [info] Response body: 
+            {
+                "token" : "Dic7sgL0ml0osny4pwtVVcfNfUdF",
+                "type" : "Bearer",
+                "scope" : {
+                "merchant_id":"MER_7e3e2c7df34f42819b3edee31022ee3f",
+                "merchant_name":"Sandbox_merchant_3",
+                "accounts":[{"id":"TKA_b3a46f0f351f43cfad20acf5c32fea50","name":"tokenization","permissions":["PMT_POST_Create_Single"]}]
+                },
+                "app_id" : "UZFdWttexkMcxUOT3SWFdm3apeowUeAp",
+                "app_name" : "rotowash",
+                "time_created" : "2025-03-18T11:18:55.309Z",
+                "seconds_to_expire" : 86399,
+                "email" : "anupamsprinix@gmail.com"
+            }
+        
+[2025-03-18 11:18:55.512820] [info] Response END
+[2025-03-18 11:18:55.512834] [info] Request/Response END
+[2025-03-18 11:18:55.512856] [info] =============================================
+[2025-03-18 11:19:42.055485] [info] Request/Response START
+[2025-03-18 11:19:42.055587] [info] Request START
+[2025-03-18 11:19:42.055598] [info] Request verb: POST
+[2025-03-18 11:19:42.055607] [info] Request endpoint: https://apis.sandbox.globalpay.com/ucp/accesstoken
+[2025-03-18 11:19:42.055613] [info] Request headers: 
+    0: 'x-gp-platform: wordpress;version=6.7.1;woocommerce;version=9.7.1'
+    1: 'x-gp-extension: globalpayments-woocommerce;version=1.12.1'
+    2: 'X-GP-Version: 2021-03-22'
+    3: 'Accept: application/json'
+    4: 'Accept-Encoding: gzip'
+    5: 'x-gp-sdk: php;version=8.0.1'
+    6: 'Content-Type: application/json'
+    7: 'Content-Length: 296'
+[2025-03-18 11:19:42.055733] [info] Request body: {"app_id":"UZFdWttexkMcxUOT3SWFdm3apeowUeAp","nonce":"2025-03-18T11:19:42+00:00","secret":"9219641756c2bd4b735319ea0538ce60914a91d33b7f7e1d75997670352a0e81cfbf8da49361a0e2f4bc7f10a443c4b7e785782aec6b4c3bc4480c6c70ab37a7","grant_type":"client_credentials","permissions":["PMT_POST_Create_Single"]}
+[2025-03-18 11:19:42.055742] [info] REQUEST END
+[2025-03-18 11:19:42.561717] [info] Response START
+[2025-03-18 11:19:42.561794] [info] Status code: 200
+[2025-03-18 11:19:42.561903] [info] Response body: 
+            {
+                "token" : "PhJ6VcCTgagRV8muLWSc5Cf6eb4l",
+                "type" : "Bearer",
+                "scope" : {
+                "merchant_id":"MER_7e3e2c7df34f42819b3edee31022ee3f",
+                "merchant_name":"Sandbox_merchant_3",
+                "accounts":[{"id":"TKA_b3a46f0f351f43cfad20acf5c32fea50","name":"tokenization","permissions":["PMT_POST_Create_Single"]}]
+                },
+                "app_id" : "UZFdWttexkMcxUOT3SWFdm3apeowUeAp",
+                "app_name" : "rotowash",
+                "time_created" : "2025-03-18T11:19:42.349Z",
+                "seconds_to_expire" : 86399,
+                "email" : "anupamsprinix@gmail.com"
+            }
+        
+[2025-03-18 11:19:42.561923] [info] Response END
+[2025-03-18 11:19:42.561932] [info] Request/Response END
+[2025-03-18 11:19:42.561939] [info] =============================================
+[2025-03-18 11:19:48.163641] [info] Request/Response START
+[2025-03-18 11:19:48.163840] [info] Request START
+[2025-03-18 11:19:48.163944] [info] Request verb: POST
+[2025-03-18 11:19:48.163955] [info] Request endpoint: https://apis.sandbox.globalpay.com/ucp/accesstoken
+[2025-03-18 11:19:48.163964] [info] Request headers: 
+    0: 'x-gp-platform: wordpress;version=6.7.1;woocommerce;version=9.7.1'
+    1: 'x-gp-extension: globalpayments-woocommerce;version=1.12.1'
+    2: 'X-GP-Version: 2021-03-22'
+    3: 'Accept: application/json'
+    4: 'Accept-Encoding: gzip'
+    5: 'x-gp-sdk: php;version=8.0.1'
+    6: 'Content-Type: application/json'
+    7: 'Content-Length: 296'
+[2025-03-18 11:19:48.164287] [info] Request body: {"app_id":"UZFdWttexkMcxUOT3SWFdm3apeowUeAp","nonce":"2025-03-18T11:19:48+00:00","secret":"a372c324eff461c67c0ab7d259cb967286af31cd9dee64bab9f33183a8f101fa4d39dcc90570cc1cada4dbff16a9f63aeb6cdab464cd4f8b19ea0210717ff202","grant_type":"client_credentials","permissions":["PMT_POST_Create_Single"]}
+[2025-03-18 11:19:48.164302] [info] REQUEST END
+[2025-03-18 11:19:48.615586] [info] Response START
+[2025-03-18 11:19:48.615650] [info] Status code: 200
+[2025-03-18 11:19:48.615762] [info] Response body: 
+            {
+                "token" : "QpKK1oSzRTCm0AwCK2Z25cBpZVJ9",
+                "type" : "Bearer",
+                "scope" : {
+                "merchant_id":"MER_7e3e2c7df34f42819b3edee31022ee3f",
+                "merchant_name":"Sandbox_merchant_3",
+                "accounts":[{"id":"TKA_b3a46f0f351f43cfad20acf5c32fea50","name":"tokenization","permissions":["PMT_POST_Create_Single"]}]
+                },
+                "app_id" : "UZFdWttexkMcxUOT3SWFdm3apeowUeAp",
+                "app_name" : "rotowash",
+                "time_created" : "2025-03-18T11:19:48.402Z",
+                "seconds_to_expire" : 86399,
+                "email" : "anupamsprinix@gmail.com"
+            }
+        
+[2025-03-18 11:19:48.615789] [info] Response END
+[2025-03-18 11:19:48.615803] [info] Request/Response END
+[2025-03-18 11:19:48.615816] [info] =============================================
+[2025-03-18 11:19:50.001774] [info] Request/Response START
+[2025-03-18 11:19:50.001874] [info] Request START
+[2025-03-18 11:19:50.001885] [info] Request verb: POST
+[2025-03-18 11:19:50.001893] [info] Request endpoint: https://apis.sandbox.globalpay.com/ucp/accesstoken
+[2025-03-18 11:19:50.001900] [info] Request headers: 
+    0: 'x-gp-platform: wordpress;version=6.7.1;woocommerce;version=9.7.1'
+    1: 'x-gp-extension: globalpayments-woocommerce;version=1.12.1'
+    2: 'X-GP-Version: 2021-03-22'
+    3: 'Accept: application/json'
+    4: 'Accept-Encoding: gzip'
+    5: 'x-gp-sdk: php;version=8.0.1'
+    6: 'Content-Type: application/json'
+    7: 'Content-Length: 296'
+[2025-03-18 11:19:50.002013] [info] Request body: {"app_id":"UZFdWttexkMcxUOT3SWFdm3apeowUeAp","nonce":"2025-03-18T11:19:50+00:00","secret":"b74b8b6bd3f149993268cea47f87214cf03ecd637704e786109b5930de281e2edec57293e686443fd7d97139eb10c9536ebc10423e7db9c8ff63a8b3e64e1715","grant_type":"client_credentials","permissions":["PMT_POST_Create_Single"]}
+[2025-03-18 11:19:50.002023] [info] REQUEST END
+[2025-03-18 11:19:50.485682] [info] Response START
+[2025-03-18 11:19:50.485754] [info] Status code: 200
+[2025-03-18 11:19:50.485838] [info] Response body: 
+            {
+                "token" : "kEIx0JA8AiKAQEuZiBszuNFrz7QB",
+                "type" : "Bearer",
+                "scope" : {
+                "merchant_id":"MER_7e3e2c7df34f42819b3edee31022ee3f",
+                "merchant_name":"Sandbox_merchant_3",
+                "accounts":[{"id":"TKA_b3a46f0f351f43cfad20acf5c32fea50","name":"tokenization","permissions":["PMT_POST_Create_Single"]}]
+                },
+                "app_id" : "UZFdWttexkMcxUOT3SWFdm3apeowUeAp",
+                "app_name" : "rotowash",
+                "time_created" : "2025-03-18T11:19:50.265Z",
+                "seconds_to_expire" : 86399,
+                "email" : "anupamsprinix@gmail.com"
+            }
+        
+[2025-03-18 11:19:50.485857] [info] Response END
+[2025-03-18 11:19:50.485869] [info] Request/Response END
+[2025-03-18 11:19:50.485882] [info] =============================================
+[2025-03-18 11:20:31.900877] [info] Request/Response START
+[2025-03-18 11:20:31.900996] [info] Request START
+[2025-03-18 11:20:31.901017] [info] Request verb: POST
+[2025-03-18 11:20:31.901034] [info] Request endpoint: https://apis.sandbox.globalpay.com/ucp/accesstoken
+[2025-03-18 11:20:31.901045] [info] Request headers: 
+    0: 'x-gp-platform: wordpress;version=6.7.1;woocommerce;version=9.7.1'
+    1: 'x-gp-extension: globalpayments-woocommerce;version=1.12.1'
+    2: 'X-GP-Version: 2021-03-22'
+    3: 'Accept: application/json'
+    4: 'Accept-Encoding: gzip'
+    5: 'x-gp-sdk: php;version=8.0.1'
+    6: 'Content-Type: application/json'
+    7: 'Content-Length: 255'
+[2025-03-18 11:20:31.901185] [info] Request body: {"app_id":"UZFdWttexkMcxUOT3SWFdm3apeowUeAp","nonce":"2025-03-18T11:20:31+00:00","secret":"dc74b72bc57092173f6afde27ef53b47841d6f6f526c4698a3005e6f23c50f334d5f4e671ee4c6a3fa3804e12c7444e5868e7b174540c530ba377c951b9f2448","grant_type":"client_credentials"}
+[2025-03-18 11:20:31.901195] [info] REQUEST END
+[2025-03-18 11:20:32.429402] [info] Response START
+[2025-03-18 11:20:32.429563] [info] Status code: 200
+[2025-03-18 11:20:32.429806] [info] Response body: 
+            {
+                "token" : "swFiaHcTg9ZQeAR6ijNSusI22QEV",
+                "type" : "Bearer",
+                "scope" : {
+                "merchant_id":"MER_7e3e2c7df34f42819b3edee31022ee3f",
+                "merchant_name":"Sandbox_merchant_3",
+                "accounts":[{"id":"TRA_3d0862c94f474069aed409a56f42c5cf","name":"dcc_cp","permissions":["BAT_GET_Single","TRN_GET_Platform_References","APP_GET_List","TRN_POST_Incremental","ACC_GET_List","TRN_POST_Reauthorize","ACC_GET_Single_Platform","GET_Single","INS_POST_Query","TRN_POST_Capture_Multiple","TRN_POST_Authorize","TRN_POST_Split","VER_POST_Verify","ACC_GET_Single","TRN_POST_Refund","TRN_POST_Adjust","TRN_GET_Single","AUT_POST_Results","APP_POST_Search_PFCValidate","TRN_POST_Hold","TRN_POST_Initiate","TRN_POST_Refund_Standalone","AUT_GET_List","AUT_GET_Single","APP_GET_Single","ACT_POST_Auto_Action","TRN_POST_Release","AUT_POST_Initiate","AUT_POST_Check_Availability","DEV_POST_Sync","ACT_POST_Multiple","CCS_POST_DCC","PFC_GET_List","BAT_POST_Close","TRN_POST_Reverse","TRN_POST_Confirm","TRN_POST_Capture","PFC_GET_Single","ACT_GET_Single","TRN_POST_Force","TRN_GET_List","ACT_GET_List"]},{"id":"TRA_bed12bb347764af2a6e90707e43abe80","name":"90916398","permissions":["BAT_GET_Single","TRN_GET_Platform_References","APP_GET_List","TRN_POST_Incremental","ACC_GET_List","TRN_POST_Reauthorize","ACC_GET_Single_Platform","GET_Single","INS_POST_Query","TRN_POST_Capture_Multiple","TRN_POST_Split","TRN_POST_Authorize","VER_POST_Verify","ACC_GET_Single","TRN_POST_Refund","TRN_POST_Adjust","DEV_GET_Single","TRN_GET_Single","APP_POST_Search_PFCValidate","AUT_POST_Results","TRN_POST_Hold","TRN_POST_Initiate","TRN_POST_Refund_Standalone","AUT_GET_List","AUT_GET_Single","APP_GET_Single","ACT_POST_Auto_Action","TRN_POST_Release","DEV_GET_List","AUT_POST_Initiate","AUT_POST_Check_Availability","DEV_POST_Sync","ACT_POST_Multiple","CCS_POST_DCC","PFC_GET_List","BAT_POST_Close","TRN_POST_Reverse","TRN_POST_Confirm","TRN_POST_Capture","PFC_GET_Single","ACT_GET_Single","TRN_POST_Force","TRN_GET_List","DEV_POST_Create","ACT_GET_List"]},{"id":"TRA_e30e4de8bb3e44dda8df87c74868587c","name":"dcc_p","permissions":["TRN_GET_Platform_References","APP_GET_List","TRN_POST_Incremental","LNK_PATCH_Edit","ACT_GET_Single_Logs","APP_PATCH_Edit","ACC_GET_List","APP_POST_Create","LNK_POST_Create","LNK_GET_List","TRN_POST_Capture_Multiple","TRN_POST_Split","ACC_GET_Single","DEV_GET_Single","APP_POST_Search_PFCValidate","AUT_POST_Results","TRN_POST_Hold","TRN_POST_Refund_Standalone","AUT_GET_List","AUT_GET_Single","ACT_POST_Auto_Action","DEV_GET_List","LNK_POST_Expire","AUT_POST_Initiate","DEV_POST_Sync","ACT_POST_Multiple","CCS_POST_DCC","BIN_GET_Details","BAT_POST_Close","INS_GET_List","PFC_GET_Single","TRN_POST_Capture","DEV_POST_Create","BAT_GET_Single","INS_GET_Single","CCS_GET_Bin_Ranges","ACC_GET_Single_Platform","TRN_POST_Reauthorize","GET_Single","INS_POST_Query","TRN_POST_Authorize","VER_POST_Verify","ACC_PATCH_Edit","TRN_POST_Refund","TRN_POST_Adjust","TRN_GET_Single","TRN_POST_Initiate","APP_GET_Single_Key","LNK_GET_Single","TRN_POST_Release","APP_GET_Single","AUT_POST_Check_Availability","PFC_GET_List","TRN_POST_Confirm","TRN_POST_Reverse","TRN_POST_Force","ACT_GET_Single","TRN_GET_List","ACT_GET_List"]},{"id":"TRA_baa3d4f50fda4d7c9341815c79576f27","name":"dcc","permissions":["TRN_GET_Platform_References","APP_GET_List","TRN_POST_Incremental","LNK_PATCH_Edit","ACT_GET_Single_Logs","APP_PATCH_Edit","ACC_GET_List","APP_POST_Create","LNK_POST_Create","LNK_GET_List","TRN_POST_Capture_Multiple","TRN_POST_Split","ACC_GET_Single","DEV_GET_Single","AUT_POST_Results","APP_POST_Search_PFCValidate","TRN_POST_Hold","TRN_POST_Refund_Standalone","AUT_GET_List","AUT_GET_Single","ACT_POST_Auto_Action","DEV_GET_List","LNK_POST_Expire","AUT_POST_Initiate","DEV_POST_Sync","ACT_POST_Multiple","BIN_GET_Details","CCS_POST_DCC","BAT_POST_Close","INS_GET_List","TRN_POST_Capture","PFC_GET_Single","DEV_POST_Create","BAT_GET_Single","INS_GET_Single","CCS_GET_Bin_Ranges","TRN_POST_Reauthorize","ACC_GET_Single_Platform","GET_Single","INS_POST_Query","TRN_POST_Authorize","VER_POST_Verify","ACC_PATCH_Edit","TRN_POST_Refund","TRN_POST_Adjust","TRN_GET_Single","TRN_POST_Initiate","APP_GET_Single_Key","LNK_GET_Single","TRN_POST_Release","APP_GET_Single","AUT_POST_Check_Availability","PFC_GET_List","TRN_POST_Reverse","TRN_POST_Confirm","ACT_GET_Single","TRN_POST_Force","TRN_GET_List","ACT_GET_List"]},{"id":"TRA_fffbce16019643a5a634cf68383b274a","name":"pay_link_hpp","permissions":["BAT_GET_Single","APP_GET_List","TRN_POST_Incremental","LNK_PATCH_Edit","ACC_GET_List","TRN_POST_Reauthorize","LNK_POST_Create","ACC_GET_Single_Platform","GET_Single","LNK_GET_List","INS_POST_Query","TRN_POST_Capture_Multiple","TRN_POST_Authorize","TRN_POST_Split","VER_POST_Verify","ACC_GET_Single","TRN_POST_Refund","TRN_POST_Adjust","TRN_GET_Single","AUT_POST_Results","APP_POST_Search_PFCValidate","TRN_POST_Hold","TRN_POST_Initiate","TRN_POST_Refund_Standalone","AUT_GET_List","LNK_GET_Single","AUT_GET_Single","TRN_POST_Release","ACT_POST_Auto_Action","APP_GET_Single","LNK_POST_Expire","AUT_POST_Initiate","AUT_POST_Check_Availability","DEV_POST_Sync","ACT_POST_Multiple","CCS_POST_DCC","PFC_GET_List","BAT_POST_Close","TRN_POST_Confirm","TRN_POST_Reverse","PFC_GET_Single","TRN_POST_Capture","TRN_POST_Force","ACT_GET_Single","TRN_GET_List","ACT_GET_List"]},{"id":"TRA_c9967ad7d8ec4b46b6dd44a61cde9a91","name":"transaction_processing","permissions":["TRN_GET_Platform_References","APP_GET_List","TRN_POST_Incremental","LNK_PATCH_Edit","ACT_GET_Single_Logs","ACC_GET_List","LNK_POST_Create","LNK_GET_List","TRN_POST_Capture_Multiple","TRN_POST_Split","ACC_GET_Single","DEV_GET_Single","AUT_POST_Results","APP_POST_Search_PFCValidate","TRN_POST_Hold","TRN_POST_Refund_Standalone","ACT_POST_Auto_Action","DEV_GET_List","AUT_POST_Initiate","LNK_POST_Expire","DEV_POST_Sync","ACT_POST_Multiple","CCS_POST_DCC","BIN_GET_Details","BAT_POST_Close","INS_GET_List","TRN_POST_Capture","PFC_GET_Single","DEV_POST_Create","BAT_GET_Single","INS_GET_Single","ACC_GET_Single_Platform","TRN_POST_Reauthorize","GET_Single","INS_POST_Query","TRN_POST_Authorize","VER_POST_Verify","TRN_POST_Refund","TRN_POST_Adjust","TRN_GET_Single","TRN_POST_Initiate","LNK_GET_Single","APP_GET_Single","TRN_POST_Release","AUT_POST_Check_Availability","PFC_GET_List","TRN_POST_Confirm","TRN_POST_Reverse","TRN_POST_Force","ACT_GET_Single","TRN_GET_List","ACT_GET_List"]},{"id":"TRA_2814074473414976871075ae18e44f62","name":"OpenBanking_VT","permissions":["BAT_GET_Single","TRN_GET_Platform_References","APP_GET_List","TRN_POST_Incremental","ACT_GET_Single_Logs","APP_PATCH_Edit","ACC_GET_List","APP_POST_Create","TRN_POST_Reauthorize","ACC_GET_Single_Platform","GET_Single","INS_POST_Query","TRN_POST_Capture_Multiple","TRN_POST_Split","TRN_POST_Authorize","VER_POST_Verify","ACC_GET_Single","ACC_PATCH_Edit","TRN_POST_Refund","TRN_POST_Adjust","TRN_GET_Single","APP_POST_Search_PFCValidate","AUT_POST_Results","TRN_POST_Hold","TRN_POST_Initiate","TRN_POST_Refund_Standalone","AUT_GET_List","APP_GET_Single_Key","AUT_GET_Single","ACT_POST_Auto_Action","TRN_POST_Release","APP_GET_Single","AUT_POST_Initiate","AUT_POST_Check_Availability","DEV_POST_Sync","ACT_POST_Multiple","CCS_POST_DCC","PFC_GET_List","BAT_POST_Close","TRN_POST_Confirm","TRN_POST_Reverse","PFC_GET_Single","TRN_POST_Capture","ACT_GET_Single","TRN_POST_Force","TRN_GET_List","ACT_GET_List"]},{"id":"TRA_ee3d0421f9d548398c15fd2bb99b758d","name":"MitC","permissions":["BAT_GET_Single","TRN_GET_Platform_References","APP_GET_List","TRN_POST_Incremental","ACC_GET_List","ACC_GET_Single_Platform","TRN_POST_Reauthorize","GET_Single","INS_POST_Query","TRN_POST_Capture_Multiple","TRN_POST_Split","TRN_POST_Authorize","VER_POST_Verify","ACC_GET_Single","TRN_POST_Adjust","TRN_POST_Refund","DEV_GET_Single","TRN_GET_Single","AUT_POST_Results","APP_POST_Search_PFCValidate","TRN_POST_Hold","TRN_POST_Initiate","TRN_POST_Refund_Standalone","AUT_GET_List","AUT_GET_Single","ACT_POST_Auto_Action","TRN_POST_Release","APP_GET_Single","DEV_GET_List","AUT_POST_Initiate","DEV_POST_Sync","AUT_POST_Check_Availability","ACT_POST_Multiple","CCS_POST_DCC","PFC_GET_List","BAT_POST_Close","TRN_POST_Reverse","TRN_POST_Confirm","PFC_GET_Single","TRN_POST_Capture","ACT_GET_Single","TRN_POST_Force","DEV_POST_Create","TRN_GET_List","ACT_GET_List"]},{"id":"TRA_f6308c94595443459aff51a40acc0a2e","name":"90916923","permissions":["BAT_GET_Single","TRN_GET_Platform_References","APP_GET_List","TRN_POST_Incremental","ACC_GET_List","ACC_GET_Single_Platform","TRN_POST_Reauthorize","GET_Single","INS_POST_Query","TRN_POST_Capture_Multiple","TRN_POST_Authorize","TRN_POST_Split","VER_POST_Verify","ACC_GET_Single","TRN_POST_Refund","TRN_POST_Adjust","DEV_GET_Single","TRN_GET_Single","AUT_POST_Results","APP_POST_Search_PFCValidate","TRN_POST_Hold","TRN_POST_Initiate","TRN_POST_Refund_Standalone","AUT_GET_List","AUT_GET_Single","TRN_POST_Release","APP_GET_Single","ACT_POST_Auto_Action","DEV_GET_List","AUT_POST_Initiate","DEV_POST_Sync","AUT_POST_Check_Availability","ACT_POST_Multiple","CCS_POST_DCC","PFC_GET_List","BAT_POST_Close","TRN_POST_Confirm","TRN_POST_Reverse","PFC_GET_Single","TRN_POST_Capture","TRN_POST_Force","ACT_GET_Single","DEV_POST_Create","TRN_GET_List","ACT_GET_List"]},{"id":"TRA_e50028826456453db3d127145655de12","name":"paylink","permissions":["LNK_POST_Expire","LNK_POST_Create","LNK_GET_List","LNK_GET_Single","LNK_PATCH_Edit","ACT_POST_Auto_Action"]},{"id":"TRA_2f92c641eb7f43449541a038baea9154","name":"dcc_rate","permissions":["TRN_GET_Platform_References","APP_GET_List","TRN_POST_Incremental","LNK_PATCH_Edit","ACT_GET_Single_Logs","APP_PATCH_Edit","APP_POST_Create","ACC_GET_List","LNK_POST_Create","LNK_GET_List","TRN_POST_Capture_Multiple","TRN_POST_Split","ACC_GET_Single","DEV_GET_Single","APP_POST_Search_PFCValidate","AUT_POST_Results","TRN_POST_Hold","TRN_POST_Refund_Standalone","AUT_GET_List","AUT_GET_Single","ACT_POST_Auto_Action","DEV_GET_List","AUT_POST_Initiate","LNK_POST_Expire","DEV_POST_Sync","ACT_POST_Multiple","BIN_GET_Details","CCS_POST_DCC","INS_GET_List","BAT_POST_Close","PFC_GET_Single","TRN_POST_Capture","DEV_POST_Create","BAT_GET_Single","CCS_GET_Bin_Ranges","INS_GET_Single","TRN_POST_Reauthorize","ACC_GET_Single_Platform","GET_Single","INS_POST_Query","TRN_POST_Authorize","VER_POST_Verify","ACC_PATCH_Edit","TRN_POST_Adjust","TRN_POST_Refund","TRN_GET_Single","TRN_POST_Initiate","APP_GET_Single_Key","LNK_GET_Single","APP_GET_Single","TRN_POST_Release","AUT_POST_Check_Availability","PFC_GET_List","TRN_POST_Reverse","TRN_POST_Confirm","TRN_POST_Force","ACT_GET_Single","TRN_GET_List","ACT_GET_List"]},{"id":"TKA_b3a46f0f351f43cfad20acf5c32fea50","name":"tokenization","permissions":["PMT_POST_Create_Single","PYR_GET_Single","APP_GET_List","PMT_POST_Detokenize","PMT_POST_Search","ACT_GET_Single_Logs","APP_PATCH_Edit","ACC_GET_List","APP_POST_Create","ACC_GET_Single_Platform","GET_Single","PYR_GET_List","ACC_GET_Single","APP_POST_Search_PFCValidate","APP_GET_Single_Key","ACT_POST_Auto_Action","APP_GET_Single","PMT_GET_List","PMT_POST_Create","ACT_POST_Multiple","PMT_Delete","PFC_GET_List","PMT_GET_Single","PMT_PATCH_Edit","PYR_POST_Create","PFC_GET_Single","ACT_GET_Single","PYR_POST_Edit","ACT_GET_List"]},{"id":"DIA_d4f75884b1e54ae4a5e904155f629f26","name":"dispute_management","permissions":["GET_Single","DIS_POST_Challenge","ACT_POST_Multiple","ACC_GET_Single","DIS_POST_Accept","DIS_GET_Lists","ACT_GET_Single","ACT_GET_List","DIS_GET_Single","ACC_GET_List"]},{"id":"DAA_fabf29a777724d83998f6cc4747b7d9a","name":"settlement_reporting","permissions":["APP_GET_List","ACT_GET_Single_Logs","APP_PATCH_Edit","TRN_GET_List_Funded","ACC_GET_List","APP_POST_Create","ACC_GET_Single_Platform","GET_Single","DEP_GET_List","ACC_GET_Single","APP_POST_Search_PFCValidate","RPT_GET_List","DIS_GET_List_Funded","APP_GET_Single_Key","DIS_GET_Single_Funded","FND_GET_List","ACT_POST_Auto_Action","APP_GET_Single","ACT_POST_Multiple","TRN_GET_Single_Funded","PFC_GET_List","RPT_GET_Monthly_Fees_List","TRN_GET_List_Funded_Fees","PFC_GET_Single","ACT_GET_Single","DEP_GET_Single","ACT_GET_List"]},{"id":"MMA_0c4672f85d13450ba5655df2ffa30cbc","name":"my_merchants","permissions":["APP_GET_List","ACT_GET_Single_Logs","ACC_GET_List","MER_POST_Create","MER_ACT_GET_Single_Logs","MER_HLD","ACC_GET_Single","MER_TRN","MER_PFC","MER_LNK","ACT_POST_Auto_Action","MER_TRF","MER_ACT_POST_Multiple","ACT_POST_Multiple","MER_AUT","MER_GET_List","MER_GET_Single","MER_ACC_POST_Create","PFC_GET_Single","MER_DOC","MER_ACT","MER_CCS","MER_TRN_GET_Platform_References","MER_BIN","ACC_GET_Single_Platform","MER_PMT_POST_Detokenize","MER_VER","MER_APP","GET_Single","MER_RAS","MER_ACC_PATCH_Edit","MER_APP_GET_Single_Key","MER_FND","MER_REL","ADD_GET_List","MER_PMT","MER_BAT","MER_DEV","APP_GET_Single_Key","MER_INS","MER_ACC_GET_Single_Platform","APP_GET_Single","MER_ACC","MER_TRN_POST_Force","PFC_GET_List","MER_TRN_POST_Refund_Standalone","PFC_PATCH_Edit","ACT_GET_Single","MER_PATCH_Edit","ACT_GET_List"]},{"id":"RAA_345a9023c0824a4893ba44715af29337","name":"risk_assessment1","permissions":["GET_Single","APP_POST_Search_PFCValidate","PFC_GET_List","ACC_GET_Single","PFC_GET_Single","RAS_POST_Create","ACC_GET_List"]},{"id":"RAA_972cdb3eea37429786ae3afc0181d457","name":"EOS_RiskAssessment","permissions":["APP_POST_Search_PFCValidate","GET_Single","ACC_GET_Single","ACT_POST_Auto_Action","RAS_POST_Create","ACC_GET_List"]}]
+                },
+                "app_id" : "UZFdWttexkMcxUOT3SWFdm3apeowUeAp",
+                "app_name" : "rotowash",
+                "time_created" : "2025-03-18T11:20:32.162Z",
+                "seconds_to_expire" : 86399,
+                "email" : "anupamsprinix@gmail.com"
+            }
+        
+[2025-03-18 11:20:32.429857] [info] Response END
+[2025-03-18 11:20:32.429866] [info] Request/Response END
+[2025-03-18 11:20:32.429873] [info] =============================================
+[2025-03-18 11:20:32.467832] [info] Request/Response START
+[2025-03-18 11:20:32.467895] [info] Request START
+[2025-03-18 11:20:32.467911] [info] Request verb: POST
+[2025-03-18 11:20:32.467924] [info] Request endpoint: https://apis.sandbox.globalpay.com/ucp/transactions
+[2025-03-18 11:20:32.467936] [info] Request headers: 
+    0: 'x-gp-platform: wordpress;version=6.7.1;woocommerce;version=9.7.1'
+    1: 'x-gp-extension: globalpayments-woocommerce;version=1.12.1'
+    2: 'X-GP-Version: 2021-03-22'
+    3: 'Accept: application/json'
+    4: 'Accept-Encoding: gzip'
+    5: 'x-gp-sdk: php;version=8.0.1'
+    6: 'Content-Type: application/json'
+    7: 'Content-Length: 337'
+    8: 'Authorization: Bearer swFiaHcTg9ZQeAR6ijNSusI22QEV'
+[2025-03-18 11:20:32.467984] [info] Request body: {"account_id":"TRA_3d0862c94f474069aed409a56f42c5cf","channel":"CNP","country":"GB","type":"SALE","capture_mode":"AUTO","amount":"188880","currency":"GBP","reference":"cb4fdcae-8b19-47c0-acc0-bc8abeba9827","order":{"reference":"10177"},"payment_method":{"id":"PMT_b6f1dc8a-fd01-4365-9866-1abde311aaa2","entry_mode":"ECOM","name":"Test"}}
+[2025-03-18 11:20:32.467998] [info] REQUEST END
+[2025-03-18 11:20:37.595067] [info] Response START
+[2025-03-18 11:20:37.595170] [info] Status code: 400
+[2025-03-18 11:20:37.595211] [info] Response body: 
+           {
+            "error_code": "INVALID_REQUEST_DATA",
+            "detailed_error_code": "40041",
+            "detailed_error_description": "Merchant configuration does not exist for the following combination: country - GB, channel - CNP, currency - GBP"
+           }
+           
+[2025-03-18 11:20:37.595222] [info] Response END
+[2025-03-18 11:20:37.595231] [info] Request/Response END
+[2025-03-18 11:20:37.595237] [info] =============================================
+[2025-03-18 11:20:37.598309] [info] Exception START
+[2025-03-18 11:20:37.598377] [info] Response headers: 
+    0: 'HTTP/1.1 400 Bad Request
+    Date: Tue, 18 Mar 2025 11:20:37 GMT
+    Content-Type: application/json
+    Transfer-Encoding: chunked
+    Connection: keep-alive
+    Accept: application/json
+    X-GP-Version: 2021-03-22
+    X-GP-Idempotency: 
+    x_global_transaction_id: rrt-fd398360-4b85-4168-98a3-b4b5cfb26af1y74j9
+    x_global_transaction_id_source: gp-apigee
+    Cache-Control: no-cache, no-store, must-revalidate
+    X-Content-Type-Options: nosniff
+    Access-Control-Allow-Origin: 
+    Access-Control-Allow-Headers: origin, apikey, apienv, authorization, Authorization, x-requested-with, accept, content-type, username, x-gp-version,x-gp-library,X-GP-Idempotency,x-gp-idempotency,X-GP-IDEMPOTENCY
+    Access-Control-Max-Age: 3628800
+    Access-Control-Allow-Methods: GET, PUT, POST, DELETE, PATCH, OPTIONS
+    Access-Control-Allow-Credentials: true
+    Pragma: no-cache
+    Content-Encoding: gzip
+    Strict-Transport-Security: max-age=31536000; includeSubDomains
+    
+    '
+[2025-03-18 11:20:37.598432] [info] Error occurred while communicating with the gateway
+[2025-03-18 11:20:37.598447] [info] Exception type: GlobalPayments\Api\Entities\Exceptions\GatewayException
+[2025-03-18 11:20:37.598459] [info] Exception message: Status Code: INVALID_REQUEST_DATA - Merchant configuration does not exist for the following combination: country - GB, channel - CNP, currency - GBP
+[2025-03-18 11:20:37.598469] [info] Exception END
+[2025-03-18 11:20:37.598479] [info] =============================================
+[2025-03-18 11:23:32.200047] [info] Request/Response START
+[2025-03-18 11:23:32.200366] [info] Request START
+[2025-03-18 11:23:32.200395] [info] Request verb: POST
+[2025-03-18 11:23:32.200407] [info] Request endpoint: https://apis.sandbox.globalpay.com/ucp/accesstoken
+[2025-03-18 11:23:32.200422] [info] Request headers: 
+    0: 'x-gp-platform: wordpress;version=6.7.1;woocommerce;version=9.7.1'
+    1: 'x-gp-extension: globalpayments-woocommerce;version=1.12.1'
+    2: 'X-GP-Version: 2021-03-22'
+    3: 'Accept: application/json'
+    4: 'Accept-Encoding: gzip'
+    5: 'x-gp-sdk: php;version=8.0.1'
+    6: 'Content-Type: application/json'
+    7: 'Content-Length: 296'
+[2025-03-18 11:23:32.200567] [info] Request body: {"app_id":"Bbxfi9G3DLWikIHUJYcIQ2BsjNFCWR45","nonce":"2025-03-18T11:23:32+00:00","secret":"4f06af663b1481501a8bd5766d859c45fac740fc30a6b377e048d8cd5fbb2dbb5dbade908a0cc26e4255155d7b20286e4e7cffb3cfc5e420d76aaccbce0ada97","grant_type":"client_credentials","permissions":["PMT_POST_Create_Single"]}
+[2025-03-18 11:23:32.200582] [info] REQUEST END
+[2025-03-18 11:23:32.754653] [info] Response START
+[2025-03-18 11:23:32.754729] [info] Status code: 200
+[2025-03-18 11:23:32.754864] [info] Response body: 
+            {
+                "token" : "G6VmrvVVDm6vp5Tz9tXdpvdiNSMy",
+                "type" : "Bearer",
+                "scope" : {
+                "merchant_id":"MER_7e3e2c7df34f42819b3edee31022ee3f",
+                "merchant_name":"Sandbox_merchant_3",
+                "accounts":[{"id":"TKA_b3a46f0f351f43cfad20acf5c32fea50","name":"tokenization","permissions":["PMT_POST_Create_Single"]}]
+                },
+                "app_id" : "Bbxfi9G3DLWikIHUJYcIQ2BsjNFCWR45",
+                "app_name" : "rotowash2",
+                "time_created" : "2025-03-18T11:23:32.541Z",
+                "seconds_to_expire" : 86399,
+                "email" : "sudhanshu.wdev@gmail.com"
+            }
+        
+[2025-03-18 11:23:32.754882] [info] Response END
+[2025-03-18 11:23:32.754893] [info] Request/Response END
+[2025-03-18 11:23:32.754903] [info] =============================================
+[2025-03-18 11:23:35.384783] [info] Request/Response START
+[2025-03-18 11:23:35.384871] [info] Request START
+[2025-03-18 11:23:35.384884] [info] Request verb: POST
+[2025-03-18 11:23:35.384891] [info] Request endpoint: https://apis.sandbox.globalpay.com/ucp/accesstoken
+[2025-03-18 11:23:35.384898] [info] Request headers: 
+    0: 'x-gp-platform: wordpress;version=6.7.1;woocommerce;version=9.7.1'
+    1: 'x-gp-extension: globalpayments-woocommerce;version=1.12.1'
+    2: 'X-GP-Version: 2021-03-22'
+    3: 'Accept: application/json'
+    4: 'Accept-Encoding: gzip'
+    5: 'x-gp-sdk: php;version=8.0.1'
+    6: 'Content-Type: application/json'
+    7: 'Content-Length: 296'
+[2025-03-18 11:23:35.385020] [info] Request body: {"app_id":"Bbxfi9G3DLWikIHUJYcIQ2BsjNFCWR45","nonce":"2025-03-18T11:23:35+00:00","secret":"b9e9a456f53c4d67b54fc9b07422dcd0f2fcd35487c8db3b4e52c4e7f611218d20e69eeef6566467bf1e5c05c832de6acbe4a34c6b6aeef260717e184070dd2e","grant_type":"client_credentials","permissions":["PMT_POST_Create_Single"]}
+[2025-03-18 11:23:35.385029] [info] REQUEST END
+[2025-03-18 11:23:35.793607] [info] Response START
+[2025-03-18 11:23:35.793678] [info] Status code: 200
+[2025-03-18 11:23:35.793761] [info] Response body: 
+            {
+                "token" : "CG5U4ANGqBBGhxraBQrpGjxyY9so",
+                "type" : "Bearer",
+                "scope" : {
+                "merchant_id":"MER_7e3e2c7df34f42819b3edee31022ee3f",
+                "merchant_name":"Sandbox_merchant_3",
+                "accounts":[{"id":"TKA_b3a46f0f351f43cfad20acf5c32fea50","name":"tokenization","permissions":["PMT_POST_Create_Single"]}]
+                },
+                "app_id" : "Bbxfi9G3DLWikIHUJYcIQ2BsjNFCWR45",
+                "app_name" : "rotowash2",
+                "time_created" : "2025-03-18T11:23:35.592Z",
+                "seconds_to_expire" : 86399,
+                "email" : "sudhanshu.wdev@gmail.com"
+            }
+        
+[2025-03-18 11:23:35.793792] [info] Response END
+[2025-03-18 11:23:35.793806] [info] Request/Response END
+[2025-03-18 11:23:35.793817] [info] =============================================
+[2025-03-18 11:29:24.115192] [info] Request/Response START
+[2025-03-18 11:29:24.115287] [info] Request START
+[2025-03-18 11:29:24.115298] [info] Request verb: POST
+[2025-03-18 11:29:24.115305] [info] Request endpoint: https://apis.sandbox.globalpay.com/ucp/accesstoken
+[2025-03-18 11:29:24.115313] [info] Request headers: 
+    0: 'x-gp-platform: wordpress;version=6.7.1;woocommerce;version=9.7.1'
+    1: 'x-gp-extension: globalpayments-woocommerce;version=1.12.1'
+    2: 'X-GP-Version: 2021-03-22'
+    3: 'Accept: application/json'
+    4: 'Accept-Encoding: gzip'
+    5: 'x-gp-sdk: php;version=8.0.1'
+    6: 'Content-Type: application/json'
+    7: 'Content-Length: 255'
+[2025-03-18 11:29:24.115467] [info] Request body: {"app_id":"Bbxfi9G3DLWikIHUJYcIQ2BsjNFCWR45","nonce":"2025-03-18T11:29:24+00:00","secret":"c0bf0f9df89d329bddc0bab47b4024da44ff01b54ca2ba59db84dc28844e566252a88d857cb7f138fcb10cfb27c1ee403250a10cfe618cdc837ea10719c3c55f","grant_type":"client_credentials"}
+[2025-03-18 11:29:24.115482] [info] REQUEST END
+[2025-03-18 11:29:24.671581] [info] Response START
+[2025-03-18 11:29:24.671741] [info] Status code: 200
+[2025-03-18 11:29:24.671890] [info] Response body: 
+            {
+                "token" : "UsbrnNs77ApitxCmIkfrHwef5HfA",
+                "type" : "Bearer",
+                "scope" : {
+                "merchant_id":"MER_7e3e2c7df34f42819b3edee31022ee3f",
+                "merchant_name":"Sandbox_merchant_3",
+                "accounts":[{"id":"TRA_e50028826456453db3d127145655de12","name":"paylink","permissions":["LNK_POST_Expire","LNK_POST_Create","LNK_GET_List","LNK_GET_Single","LNK_PATCH_Edit","ACT_POST_Auto_Action"]},{"id":"TRA_bed12bb347764af2a6e90707e43abe80","name":"90916398","permissions":["BAT_GET_Single","TRN_GET_Platform_References","APP_GET_List","TRN_POST_Incremental","ACC_GET_List","TRN_POST_Reauthorize","ACC_GET_Single_Platform","GET_Single","INS_POST_Query","TRN_POST_Capture_Multiple","TRN_POST_Split","TRN_POST_Authorize","VER_POST_Verify","ACC_GET_Single","TRN_POST_Refund","TRN_POST_Adjust","DEV_GET_Single","TRN_GET_Single","APP_POST_Search_PFCValidate","AUT_POST_Results","TRN_POST_Hold","TRN_POST_Initiate","TRN_POST_Refund_Standalone","AUT_GET_List","AUT_GET_Single","APP_GET_Single","ACT_POST_Auto_Action","TRN_POST_Release","DEV_GET_List","AUT_POST_Initiate","AUT_POST_Check_Availability","DEV_POST_Sync","ACT_POST_Multiple","CCS_POST_DCC","PFC_GET_List","BAT_POST_Close","TRN_POST_Reverse","TRN_POST_Confirm","TRN_POST_Capture","PFC_GET_Single","ACT_GET_Single","TRN_POST_Force","TRN_GET_List","DEV_POST_Create","ACT_GET_List"]},{"id":"TRA_baa3d4f50fda4d7c9341815c79576f27","name":"dcc","permissions":["TRN_GET_Platform_References","APP_GET_List","TRN_POST_Incremental","LNK_PATCH_Edit","ACT_GET_Single_Logs","APP_PATCH_Edit","ACC_GET_List","APP_POST_Create","LNK_POST_Create","LNK_GET_List","TRN_POST_Capture_Multiple","TRN_POST_Split","ACC_GET_Single","DEV_GET_Single","AUT_POST_Results","APP_POST_Search_PFCValidate","TRN_POST_Hold","TRN_POST_Refund_Standalone","AUT_GET_List","AUT_GET_Single","ACT_POST_Auto_Action","DEV_GET_List","LNK_POST_Expire","AUT_POST_Initiate","DEV_POST_Sync","ACT_POST_Multiple","BIN_GET_Details","CCS_POST_DCC","BAT_POST_Close","INS_GET_List","TRN_POST_Capture","PFC_GET_Single","DEV_POST_Create","BAT_GET_Single","INS_GET_Single","CCS_GET_Bin_Ranges","TRN_POST_Reauthorize","ACC_GET_Single_Platform","GET_Single","INS_POST_Query","TRN_POST_Authorize","VER_POST_Verify","ACC_PATCH_Edit","TRN_POST_Refund","TRN_POST_Adjust","TRN_GET_Single","TRN_POST_Initiate","APP_GET_Single_Key","LNK_GET_Single","TRN_POST_Release","APP_GET_Single","AUT_POST_Check_Availability","PFC_GET_List","TRN_POST_Reverse","TRN_POST_Confirm","ACT_GET_Single","TRN_POST_Force","TRN_GET_List","ACT_GET_List"]},{"id":"TRA_2f92c641eb7f43449541a038baea9154","name":"dcc_rate","permissions":["TRN_GET_Platform_References","APP_GET_List","TRN_POST_Incremental","LNK_PATCH_Edit","ACT_GET_Single_Logs","APP_PATCH_Edit","APP_POST_Create","ACC_GET_List","LNK_POST_Create","LNK_GET_List","TRN_POST_Capture_Multiple","TRN_POST_Split","ACC_GET_Single","DEV_GET_Single","APP_POST_Search_PFCValidate","AUT_POST_Results","TRN_POST_Hold","TRN_POST_Refund_Standalone","AUT_GET_List","AUT_GET_Single","ACT_POST_Auto_Action","DEV_GET_List","AUT_POST_Initiate","LNK_POST_Expire","DEV_POST_Sync","ACT_POST_Multiple","BIN_GET_Details","CCS_POST_DCC","INS_GET_List","BAT_POST_Close","PFC_GET_Single","TRN_POST_Capture","DEV_POST_Create","BAT_GET_Single","CCS_GET_Bin_Ranges","INS_GET_Single","TRN_POST_Reauthorize","ACC_GET_Single_Platform","GET_Single","INS_POST_Query","TRN_POST_Authorize","VER_POST_Verify","ACC_PATCH_Edit","TRN_POST_Adjust","TRN_POST_Refund","TRN_GET_Single","TRN_POST_Initiate","APP_GET_Single_Key","LNK_GET_Single","APP_GET_Single","TRN_POST_Release","AUT_POST_Check_Availability","PFC_GET_List","TRN_POST_Reverse","TRN_POST_Confirm","TRN_POST_Force","ACT_GET_Single","TRN_GET_List","ACT_GET_List"]},{"id":"TRA_ee3d0421f9d548398c15fd2bb99b758d","name":"MitC","permissions":["BAT_GET_Single","TRN_GET_Platform_References","APP_GET_List","TRN_POST_Incremental","ACC_GET_List","ACC_GET_Single_Platform","TRN_POST_Reauthorize","GET_Single","INS_POST_Query","TRN_POST_Capture_Multiple","TRN_POST_Split","TRN_POST_Authorize","VER_POST_Verify","ACC_GET_Single","TRN_POST_Adjust","TRN_POST_Refund","DEV_GET_Single","TRN_GET_Single","AUT_POST_Results","APP_POST_Search_PFCValidate","TRN_POST_Hold","TRN_POST_Initiate","TRN_POST_Refund_Standalone","AUT_GET_List","AUT_GET_Single","ACT_POST_Auto_Action","TRN_POST_Release","APP_GET_Single","DEV_GET_List","AUT_POST_Initiate","DEV_POST_Sync","AUT_POST_Check_Availability","ACT_POST_Multiple","CCS_POST_DCC","PFC_GET_List","BAT_POST_Close","TRN_POST_Reverse","TRN_POST_Confirm","PFC_GET_Single","TRN_POST_Capture","ACT_GET_Single","TRN_POST_Force","DEV_POST_Create","TRN_GET_List","ACT_GET_List"]},{"id":"TRA_fffbce16019643a5a634cf68383b274a","name":"pay_link_hpp","permissions":["BAT_GET_Single","APP_GET_List","TRN_POST_Incremental","LNK_PATCH_Edit","ACC_GET_List","TRN_POST_Reauthorize","LNK_POST_Create","ACC_GET_Single_Platform","GET_Single","LNK_GET_List","INS_POST_Query","TRN_POST_Capture_Multiple","TRN_POST_Authorize","TRN_POST_Split","VER_POST_Verify","ACC_GET_Single","TRN_POST_Refund","TRN_POST_Adjust","TRN_GET_Single","AUT_POST_Results","APP_POST_Search_PFCValidate","TRN_POST_Hold","TRN_POST_Initiate","TRN_POST_Refund_Standalone","AUT_GET_List","LNK_GET_Single","AUT_GET_Single","TRN_POST_Release","ACT_POST_Auto_Action","APP_GET_Single","LNK_POST_Expire","AUT_POST_Initiate","AUT_POST_Check_Availability","DEV_POST_Sync","ACT_POST_Multiple","CCS_POST_DCC","PFC_GET_List","BAT_POST_Close","TRN_POST_Confirm","TRN_POST_Reverse","PFC_GET_Single","TRN_POST_Capture","TRN_POST_Force","ACT_GET_Single","TRN_GET_List","ACT_GET_List"]},{"id":"TRA_c9967ad7d8ec4b46b6dd44a61cde9a91","name":"transaction_processing","permissions":["TRN_GET_Platform_References","APP_GET_List","TRN_POST_Incremental","LNK_PATCH_Edit","ACT_GET_Single_Logs","ACC_GET_List","LNK_POST_Create","LNK_GET_List","TRN_POST_Capture_Multiple","TRN_POST_Split","ACC_GET_Single","DEV_GET_Single","AUT_POST_Results","APP_POST_Search_PFCValidate","TRN_POST_Hold","TRN_POST_Refund_Standalone","ACT_POST_Auto_Action","DEV_GET_List","AUT_POST_Initiate","LNK_POST_Expire","DEV_POST_Sync","ACT_POST_Multiple","CCS_POST_DCC","BIN_GET_Details","BAT_POST_Close","INS_GET_List","TRN_POST_Capture","PFC_GET_Single","DEV_POST_Create","BAT_GET_Single","INS_GET_Single","ACC_GET_Single_Platform","TRN_POST_Reauthorize","GET_Single","INS_POST_Query","TRN_POST_Authorize","VER_POST_Verify","TRN_POST_Refund","TRN_POST_Adjust","TRN_GET_Single","TRN_POST_Initiate","LNK_GET_Single","APP_GET_Single","TRN_POST_Release","AUT_POST_Check_Availability","PFC_GET_List","TRN_POST_Confirm","TRN_POST_Reverse","TRN_POST_Force","ACT_GET_Single","TRN_GET_List","ACT_GET_List"]},{"id":"TRA_e30e4de8bb3e44dda8df87c74868587c","name":"dcc_p","permissions":["TRN_GET_Platform_References","APP_GET_List","TRN_POST_Incremental","LNK_PATCH_Edit","ACT_GET_Single_Logs","APP_PATCH_Edit","ACC_GET_List","APP_POST_Create","LNK_POST_Create","LNK_GET_List","TRN_POST_Capture_Multiple","TRN_POST_Split","ACC_GET_Single","DEV_GET_Single","APP_POST_Search_PFCValidate","AUT_POST_Results","TRN_POST_Hold","TRN_POST_Refund_Standalone","AUT_GET_List","AUT_GET_Single","ACT_POST_Auto_Action","DEV_GET_List","LNK_POST_Expire","AUT_POST_Initiate","DEV_POST_Sync","ACT_POST_Multiple","CCS_POST_DCC","BIN_GET_Details","BAT_POST_Close","INS_GET_List","PFC_GET_Single","TRN_POST_Capture","DEV_POST_Create","BAT_GET_Single","INS_GET_Single","CCS_GET_Bin_Ranges","ACC_GET_Single_Platform","TRN_POST_Reauthorize","GET_Single","INS_POST_Query","TRN_POST_Authorize","VER_POST_Verify","ACC_PATCH_Edit","TRN_POST_Refund","TRN_POST_Adjust","TRN_GET_Single","TRN_POST_Initiate","APP_GET_Single_Key","LNK_GET_Single","TRN_POST_Release","APP_GET_Single","AUT_POST_Check_Availability","PFC_GET_List","TRN_POST_Confirm","TRN_POST_Reverse","TRN_POST_Force","ACT_GET_Single","TRN_GET_List","ACT_GET_List"]},{"id":"TRA_f6308c94595443459aff51a40acc0a2e","name":"90916923","permissions":["BAT_GET_Single","TRN_GET_Platform_References","APP_GET_List","TRN_POST_Incremental","ACC_GET_List","ACC_GET_Single_Platform","TRN_POST_Reauthorize","GET_Single","INS_POST_Query","TRN_POST_Capture_Multiple","TRN_POST_Authorize","TRN_POST_Split","VER_POST_Verify","ACC_GET_Single","TRN_POST_Refund","TRN_POST_Adjust","DEV_GET_Single","TRN_GET_Single","AUT_POST_Results","APP_POST_Search_PFCValidate","TRN_POST_Hold","TRN_POST_Initiate","TRN_POST_Refund_Standalone","AUT_GET_List","AUT_GET_Single","TRN_POST_Release","APP_GET_Single","ACT_POST_Auto_Action","DEV_GET_List","AUT_POST_Initiate","DEV_POST_Sync","AUT_POST_Check_Availability","ACT_POST_Multiple","CCS_POST_DCC","PFC_GET_List","BAT_POST_Close","TRN_POST_Confirm","TRN_POST_Reverse","PFC_GET_Single","TRN_POST_Capture","TRN_POST_Force","ACT_GET_Single","DEV_POST_Create","TRN_GET_List","ACT_GET_List"]},{"id":"TRA_2814074473414976871075ae18e44f62","name":"OpenBanking_VT","permissions":["BAT_GET_Single","TRN_GET_Platform_References","APP_GET_List","TRN_POST_Incremental","ACT_GET_Single_Logs","APP_PATCH_Edit","ACC_GET_List","APP_POST_Create","TRN_POST_Reauthorize","ACC_GET_Single_Platform","GET_Single","INS_POST_Query","TRN_POST_Capture_Multiple","TRN_POST_Split","TRN_POST_Authorize","VER_POST_Verify","ACC_GET_Single","ACC_PATCH_Edit","TRN_POST_Refund","TRN_POST_Adjust","TRN_GET_Single","APP_POST_Search_PFCValidate","AUT_POST_Results","TRN_POST_Hold","TRN_POST_Initiate","TRN_POST_Refund_Standalone","AUT_GET_List","APP_GET_Single_Key","AUT_GET_Single","ACT_POST_Auto_Action","TRN_POST_Release","APP_GET_Single","AUT_POST_Initiate","AUT_POST_Check_Availability","DEV_POST_Sync","ACT_POST_Multiple","CCS_POST_DCC","PFC_GET_List","BAT_POST_Close","TRN_POST_Confirm","TRN_POST_Reverse","PFC_GET_Single","TRN_POST_Capture","ACT_GET_Single","TRN_POST_Force","TRN_GET_List","ACT_GET_List"]},{"id":"TRA_3d0862c94f474069aed409a56f42c5cf","name":"dcc_cp","permissions":["BAT_GET_Single","TRN_GET_Platform_References","APP_GET_List","TRN_POST_Incremental","ACC_GET_List","TRN_POST_Reauthorize","ACC_GET_Single_Platform","GET_Single","INS_POST_Query","TRN_POST_Capture_Multiple","TRN_POST_Authorize","TRN_POST_Split","VER_POST_Verify","ACC_GET_Single","TRN_POST_Refund","TRN_POST_Adjust","TRN_GET_Single","AUT_POST_Results","APP_POST_Search_PFCValidate","TRN_POST_Hold","TRN_POST_Initiate","TRN_POST_Refund_Standalone","AUT_GET_List","AUT_GET_Single","APP_GET_Single","ACT_POST_Auto_Action","TRN_POST_Release","AUT_POST_Initiate","AUT_POST_Check_Availability","DEV_POST_Sync","ACT_POST_Multiple","CCS_POST_DCC","PFC_GET_List","BAT_POST_Close","TRN_POST_Reverse","TRN_POST_Confirm","TRN_POST_Capture","PFC_GET_Single","ACT_GET_Single","TRN_POST_Force","TRN_GET_List","ACT_GET_List"]},{"id":"TKA_b3a46f0f351f43cfad20acf5c32fea50","name":"tokenization","permissions":["PMT_POST_Create_Single","PYR_GET_Single","APP_GET_List","PMT_POST_Detokenize","PMT_POST_Search","ACT_GET_Single_Logs","APP_PATCH_Edit","ACC_GET_List","APP_POST_Create","ACC_GET_Single_Platform","GET_Single","PYR_GET_List","ACC_GET_Single","APP_POST_Search_PFCValidate","APP_GET_Single_Key","ACT_POST_Auto_Action","APP_GET_Single","PMT_GET_List","PMT_POST_Create","ACT_POST_Multiple","PMT_Delete","PFC_GET_List","PMT_GET_Single","PMT_PATCH_Edit","PYR_POST_Create","PFC_GET_Single","ACT_GET_Single","PYR_POST_Edit","ACT_GET_List"]},{"id":"DIA_d4f75884b1e54ae4a5e904155f629f26","name":"dispute_management","permissions":["GET_Single","DIS_POST_Challenge","ACT_POST_Multiple","ACC_GET_Single","DIS_POST_Accept","DIS_GET_Lists","ACT_GET_Single","ACT_GET_List","DIS_GET_Single","ACC_GET_List"]},{"id":"DAA_fabf29a777724d83998f6cc4747b7d9a","name":"settlement_reporting","permissions":["APP_GET_List","ACT_GET_Single_Logs","APP_PATCH_Edit","TRN_GET_List_Funded","ACC_GET_List","APP_POST_Create","ACC_GET_Single_Platform","GET_Single","DEP_GET_List","ACC_GET_Single","APP_POST_Search_PFCValidate","RPT_GET_List","DIS_GET_List_Funded","APP_GET_Single_Key","DIS_GET_Single_Funded","FND_GET_List","ACT_POST_Auto_Action","APP_GET_Single","ACT_POST_Multiple","TRN_GET_Single_Funded","PFC_GET_List","RPT_GET_Monthly_Fees_List","TRN_GET_List_Funded_Fees","PFC_GET_Single","ACT_GET_Single","DEP_GET_Single","ACT_GET_List"]},{"id":"MMA_0c4672f85d13450ba5655df2ffa30cbc","name":"my_merchants","permissions":["APP_GET_List","ACT_GET_Single_Logs","ACC_GET_List","MER_POST_Create","MER_ACT_GET_Single_Logs","MER_HLD","ACC_GET_Single","MER_TRN","MER_PFC","MER_LNK","ACT_POST_Auto_Action","MER_TRF","MER_ACT_POST_Multiple","ACT_POST_Multiple","MER_AUT","MER_GET_List","MER_GET_Single","MER_ACC_POST_Create","PFC_GET_Single","MER_DOC","MER_ACT","MER_CCS","MER_TRN_GET_Platform_References","MER_BIN","ACC_GET_Single_Platform","MER_PMT_POST_Detokenize","MER_VER","MER_APP","GET_Single","MER_RAS","MER_ACC_PATCH_Edit","MER_APP_GET_Single_Key","MER_FND","MER_REL","ADD_GET_List","MER_PMT","MER_BAT","MER_DEV","APP_GET_Single_Key","MER_INS","MER_ACC_GET_Single_Platform","APP_GET_Single","MER_ACC","MER_TRN_POST_Force","PFC_GET_List","MER_TRN_POST_Refund_Standalone","PFC_PATCH_Edit","ACT_GET_Single","MER_PATCH_Edit","ACT_GET_List"]},{"id":"RAA_972cdb3eea37429786ae3afc0181d457","name":"EOS_RiskAssessment","permissions":["APP_POST_Search_PFCValidate","GET_Single","ACC_GET_Single","ACT_POST_Auto_Action","RAS_POST_Create","ACC_GET_List"]},{"id":"RAA_345a9023c0824a4893ba44715af29337","name":"risk_assessment1","permissions":["GET_Single","APP_POST_Search_PFCValidate","PFC_GET_List","ACC_GET_Single","PFC_GET_Single","RAS_POST_Create","ACC_GET_List"]}]
+                },
+                "app_id" : "Bbxfi9G3DLWikIHUJYcIQ2BsjNFCWR45",
+                "app_name" : "rotowash2",
+                "time_created" : "2025-03-18T11:29:24.420Z",
+                "seconds_to_expire" : 86399,
+                "email" : "sudhanshu.wdev@gmail.com"
+            }
+        
+[2025-03-18 11:29:24.671955] [info] Response END
+[2025-03-18 11:29:24.671973] [info] Request/Response END
+[2025-03-18 11:29:24.671983] [info] =============================================
+[2025-03-18 11:29:24.698493] [info] Request/Response START
+[2025-03-18 11:29:24.698544] [info] Request START
+[2025-03-18 11:29:24.698553] [info] Request verb: POST
+[2025-03-18 11:29:24.698559] [info] Request endpoint: https://apis.sandbox.globalpay.com/ucp/transactions
+[2025-03-18 11:29:24.698566] [info] Request headers: 
+    0: 'x-gp-platform: wordpress;version=6.7.1;woocommerce;version=9.7.1'
+    1: 'x-gp-extension: globalpayments-woocommerce;version=1.12.1'
+    2: 'X-GP-Version: 2021-03-22'
+    3: 'Accept: application/json'
+    4: 'Accept-Encoding: gzip'
+    5: 'x-gp-sdk: php;version=8.0.1'
+    6: 'Content-Type: application/json'
+    7: 'Content-Length: 338'
+    8: 'Authorization: Bearer UsbrnNs77ApitxCmIkfrHwef5HfA'
+[2025-03-18 11:29:24.698604] [info] Request body: {"account_id":"TRA_e50028826456453db3d127145655de12","channel":"CNP","country":"GB","type":"SALE","capture_mode":"LATER","amount":"188880","currency":"GBP","reference":"45af7abd-dc20-46b0-92b3-2938243cb96d","order":{"reference":"10177"},"payment_method":{"id":"PMT_df821a72-8fb8-46c6-9f2b-1d85a6a63204","entry_mode":"ECOM","name":"Test"}}
+[2025-03-18 11:29:24.698611] [info] REQUEST END
+[2025-03-18 11:29:24.842746] [info] Response START
+[2025-03-18 11:29:24.842806] [info] Status code: 403
+[2025-03-18 11:29:24.842832] [info] Response body: 
+            {
+               "error_code":"ACTION_NOT_AUTHORIZED",
+               "detailed_error_code":"40212",
+               "detailed_error_description":"Permission not enabled to execute action"
+            }
+            
+[2025-03-18 11:29:24.842842] [info] Response END
+[2025-03-18 11:29:24.842849] [info] Request/Response END
+[2025-03-18 11:29:24.842856] [info] =============================================
+[2025-03-18 11:29:24.844544] [info] Exception START
+[2025-03-18 11:29:24.844587] [info] Response headers: 
+    0: 'HTTP/1.1 403 Forbidden
+    Date: Tue, 18 Mar 2025 11:29:24 GMT
+    Content-Type: application/json
+    Transfer-Encoding: chunked
+    Connection: keep-alive
+    Accept: application/json
+    X-GP-Version: 2021-03-22
+    X-GP-Idempotency: 
+    x_global_transaction_id: rrt-7c520648-e01c-4fc2-9046-ccb5703070cc2jv94
+    x_global_transaction_id_source: gp-apigee
+    Cache-Control: no-cache, no-store, must-revalidate
+    X-Content-Type-Options: nosniff
+    Access-Control-Allow-Origin: 
+    Access-Control-Allow-Headers: origin, apikey, apienv, authorization, Authorization, x-requested-with, accept, content-type, username, x-gp-version,x-gp-library,X-GP-Idempotency,x-gp-idempotency,X-GP-IDEMPOTENCY
+    Access-Control-Max-Age: 3628800
+    Access-Control-Allow-Methods: GET, PUT, POST, DELETE, PATCH, OPTIONS
+    Access-Control-Allow-Credentials: true
+    Pragma: no-cache
+    Content-Encoding: gzip
+    Strict-Transport-Security: max-age=31536000; includeSubDomains
+    
+    '
+[2025-03-18 11:29:24.844616] [info] Error occurred while communicating with the gateway
+[2025-03-18 11:29:24.844626] [info] Exception type: GlobalPayments\Api\Entities\Exceptions\GatewayException
+[2025-03-18 11:29:24.844635] [info] Exception message: Status Code: ACTION_NOT_AUTHORIZED - Permission not enabled to execute action
+[2025-03-18 11:29:24.844643] [info] Exception END
+[2025-03-18 11:29:24.844649] [info] =============================================
+[2025-03-18 11:29:42.701896] [info] Request/Response START
+[2025-03-18 11:29:42.702003] [info] Request START
+[2025-03-18 11:29:42.702014] [info] Request verb: POST
+[2025-03-18 11:29:42.702023] [info] Request endpoint: https://apis.sandbox.globalpay.com/ucp/accesstoken
+[2025-03-18 11:29:42.702029] [info] Request headers: 
+    0: 'x-gp-platform: wordpress;version=6.7.1;woocommerce;version=9.7.1'
+    1: 'x-gp-extension: globalpayments-woocommerce;version=1.12.1'
+    2: 'X-GP-Version: 2021-03-22'
+    3: 'Accept: application/json'
+    4: 'Accept-Encoding: gzip'
+    5: 'x-gp-sdk: php;version=8.0.1'
+    6: 'Content-Type: application/json'
+    7: 'Content-Length: 296'
+[2025-03-18 11:29:42.702162] [info] Request body: {"app_id":"Bbxfi9G3DLWikIHUJYcIQ2BsjNFCWR45","nonce":"2025-03-18T11:29:42+00:00","secret":"09e4dfa3d8268bc5da8c38236bf1650a50bf9719f37ff545df787c5428a7141dec3b3cc3421c8218d0bee3a3ae57b91342d1c68ebf141a9d9acaaa82ac847694","grant_type":"client_credentials","permissions":["PMT_POST_Create_Single"]}
+[2025-03-18 11:29:42.702174] [info] REQUEST END
+[2025-03-18 11:29:43.011229] [info] Response START
+[2025-03-18 11:29:43.011293] [info] Status code: 200
+[2025-03-18 11:29:43.011410] [info] Response body: 
+            {
+                "token" : "0Kv4iBNF0LG3p71IFicG9XUOEb1l",
+                "type" : "Bearer",
+                "scope" : {
+                "merchant_id":"MER_7e3e2c7df34f42819b3edee31022ee3f",
+                "merchant_name":"Sandbox_merchant_3",
+                "accounts":[{"id":"TKA_b3a46f0f351f43cfad20acf5c32fea50","name":"tokenization","permissions":["PMT_POST_Create_Single"]}]
+                },
+                "app_id" : "Bbxfi9G3DLWikIHUJYcIQ2BsjNFCWR45",
+                "app_name" : "rotowash2",
+                "time_created" : "2025-03-18T11:29:42.795Z",
+                "seconds_to_expire" : 86399,
+                "email" : "sudhanshu.wdev@gmail.com"
+            }
+        
+[2025-03-18 11:29:43.011435] [info] Response END
+[2025-03-18 11:29:43.011444] [info] Request/Response END
+[2025-03-18 11:29:43.011451] [info] =============================================
+[2025-03-18 11:48:10.458729] [info] Request/Response START
+[2025-03-18 11:48:10.458837] [info] Request START
+[2025-03-18 11:48:10.458847] [info] Request verb: POST
+[2025-03-18 11:48:10.458856] [info] Request endpoint: https://apis.sandbox.globalpay.com/ucp/accesstoken
+[2025-03-18 11:48:10.458863] [info] Request headers: 
+    0: 'x-gp-platform: wordpress;version=6.7.1;woocommerce;version=9.7.1'
+    1: 'x-gp-extension: globalpayments-woocommerce;version=1.12.1'
+    2: 'X-GP-Version: 2021-03-22'
+    3: 'Accept: application/json'
+    4: 'Accept-Encoding: gzip'
+    5: 'x-gp-sdk: php;version=8.0.1'
+    6: 'Content-Type: application/json'
+    7: 'Content-Length: 296'
+[2025-03-18 11:48:10.458986] [info] Request body: {"app_id":"3YcQUDI9IrdATLL2G6i6PqWdzXegNKUc","nonce":"2025-03-18T11:48:10+00:00","secret":"30e4207b92d7c503fb461134c9f17558bea4157469ca8d8191b3beea8f721712da7708c906d5143a6909411da088fbe9fd4c364dc37fd449f194184b9fd9ecdf","grant_type":"client_credentials","permissions":["PMT_POST_Create_Single"]}
+[2025-03-18 11:48:10.458996] [info] REQUEST END
+[2025-03-18 11:48:10.774976] [info] Response START
+[2025-03-18 11:48:10.775046] [info] Status code: 200
+[2025-03-18 11:48:10.775137] [info] Response body: 
+            {
+                "token" : "DsADvwMf715NchQKIvBJ1U4F9nrp",
+                "type" : "Bearer",
+                "scope" : {
+                "merchant_id":"MER_7e3e2c7df34f42819b3edee31022ee3f",
+                "merchant_name":"Sandbox_merchant_3",
+                "accounts":[{"id":"TKA_b3a46f0f351f43cfad20acf5c32fea50","name":"tokenization","permissions":["PMT_POST_Create_Single"]}]
+                },
+                "app_id" : "3YcQUDI9IrdATLL2G6i6PqWdzXegNKUc",
+                "app_name" : "rotowash",
+                "time_created" : "2025-03-18T11:48:10.558Z",
+                "seconds_to_expire" : 86399,
+                "email" : "tobie@connecting-dots.uk"
+            }
+        
+[2025-03-18 11:48:10.775156] [info] Response END
+[2025-03-18 11:48:10.775171] [info] Request/Response END
+[2025-03-18 11:48:10.775187] [info] =============================================
+[2025-03-18 11:48:13.135481] [info] Request/Response START
+[2025-03-18 11:48:13.135579] [info] Request START
+[2025-03-18 11:48:13.135595] [info] Request verb: POST
+[2025-03-18 11:48:13.135607] [info] Request endpoint: https://apis.sandbox.globalpay.com/ucp/accesstoken
+[2025-03-18 11:48:13.135621] [info] Request headers: 
+    0: 'x-gp-platform: wordpress;version=6.7.1;woocommerce;version=9.7.1'
+    1: 'x-gp-extension: globalpayments-woocommerce;version=1.12.1'
+    2: 'X-GP-Version: 2021-03-22'
+    3: 'Accept: application/json'
+    4: 'Accept-Encoding: gzip'
+    5: 'x-gp-sdk: php;version=8.0.1'
+    6: 'Content-Type: application/json'
+    7: 'Content-Length: 296'
+[2025-03-18 11:48:13.135746] [info] Request body: {"app_id":"3YcQUDI9IrdATLL2G6i6PqWdzXegNKUc","nonce":"2025-03-18T11:48:13+00:00","secret":"356a579432a89a56034430ce9fa2c04c0c3594c805cb48e1b9108eea55228a391c621db9b835098ad90aba2bd4914b65c3c6b50bfc5041a87045b19321863fa8","grant_type":"client_credentials","permissions":["PMT_POST_Create_Single"]}
+[2025-03-18 11:48:13.135761] [info] REQUEST END
+[2025-03-18 11:48:13.486222] [info] Response START
+[2025-03-18 11:48:13.486315] [info] Status code: 200
+[2025-03-18 11:48:13.486412] [info] Response body: 
+            {
+                "token" : "CE3kxA3GWAmw4s38yN6EpHIDIyl4",
+                "type" : "Bearer",
+                "scope" : {
+                "merchant_id":"MER_7e3e2c7df34f42819b3edee31022ee3f",
+                "merchant_name":"Sandbox_merchant_3",
+                "accounts":[{"id":"TKA_b3a46f0f351f43cfad20acf5c32fea50","name":"tokenization","permissions":["PMT_POST_Create_Single"]}]
+                },
+                "app_id" : "3YcQUDI9IrdATLL2G6i6PqWdzXegNKUc",
+                "app_name" : "rotowash",
+                "time_created" : "2025-03-18T11:48:13.275Z",
+                "seconds_to_expire" : 86399,
+                "email" : "tobie@connecting-dots.uk"
+            }
+        
+[2025-03-18 11:48:13.486428] [info] Response END
+[2025-03-18 11:48:13.486443] [info] Request/Response END
+[2025-03-18 11:48:13.486454] [info] =============================================
+[2025-03-18 11:49:12.330322] [info] Request/Response START
+[2025-03-18 11:49:12.330437] [info] Request START
+[2025-03-18 11:49:12.330451] [info] Request verb: POST
+[2025-03-18 11:49:12.330459] [info] Request endpoint: https://apis.sandbox.globalpay.com/ucp/accesstoken
+[2025-03-18 11:49:12.330466] [info] Request headers: 
+    0: 'x-gp-platform: wordpress;version=6.7.1;woocommerce;version=9.7.1'
+    1: 'x-gp-extension: globalpayments-woocommerce;version=1.12.1'
+    2: 'X-GP-Version: 2021-03-22'
+    3: 'Accept: application/json'
+    4: 'Accept-Encoding: gzip'
+    5: 'x-gp-sdk: php;version=8.0.1'
+    6: 'Content-Type: application/json'
+    7: 'Content-Length: 255'
+[2025-03-18 11:49:12.330600] [info] Request body: {"app_id":"3YcQUDI9IrdATLL2G6i6PqWdzXegNKUc","nonce":"2025-03-18T11:49:12+00:00","secret":"08af208c389476c69ad208fd007da0936541d2777b56afb1a0a83dd12702e7c9af23797a0787244385f22401dbfca72a57f19c238e867d588ab16e52e3d17b59","grant_type":"client_credentials"}
+[2025-03-18 11:49:12.330610] [info] REQUEST END
+[2025-03-18 11:49:12.769856] [info] Response START
+[2025-03-18 11:49:12.770026] [info] Status code: 200
+[2025-03-18 11:49:12.770199] [info] Response body: 
+            {
+                "token" : "HTYlTnhnsUFLN4GXj0fEL3lfpVXz",
+                "type" : "Bearer",
+                "scope" : {
+                "merchant_id":"MER_7e3e2c7df34f42819b3edee31022ee3f",
+                "merchant_name":"Sandbox_merchant_3",
+                "accounts":[{"id":"TRA_e30e4de8bb3e44dda8df87c74868587c","name":"dcc_p","permissions":["TRN_GET_Platform_References","APP_GET_List","TRN_POST_Incremental","LNK_PATCH_Edit","ACT_GET_Single_Logs","APP_PATCH_Edit","ACC_GET_List","APP_POST_Create","LNK_POST_Create","LNK_GET_List","TRN_POST_Capture_Multiple","TRN_POST_Split","ACC_GET_Single","DEV_GET_Single","APP_POST_Search_PFCValidate","AUT_POST_Results","TRN_POST_Hold","TRN_POST_Refund_Standalone","AUT_GET_List","AUT_GET_Single","ACT_POST_Auto_Action","DEV_GET_List","LNK_POST_Expire","AUT_POST_Initiate","DEV_POST_Sync","ACT_POST_Multiple","CCS_POST_DCC","BIN_GET_Details","BAT_POST_Close","INS_GET_List","PFC_GET_Single","TRN_POST_Capture","DEV_POST_Create","BAT_GET_Single","INS_GET_Single","CCS_GET_Bin_Ranges","ACC_GET_Single_Platform","TRN_POST_Reauthorize","GET_Single","INS_POST_Query","TRN_POST_Authorize","VER_POST_Verify","ACC_PATCH_Edit","TRN_POST_Refund","TRN_POST_Adjust","TRN_GET_Single","TRN_POST_Initiate","APP_GET_Single_Key","LNK_GET_Single","TRN_POST_Release","APP_GET_Single","AUT_POST_Check_Availability","PFC_GET_List","TRN_POST_Confirm","TRN_POST_Reverse","TRN_POST_Force","ACT_GET_Single","TRN_GET_List","ACT_GET_List"]},{"id":"TRA_3d0862c94f474069aed409a56f42c5cf","name":"dcc_cp","permissions":["BAT_GET_Single","TRN_GET_Platform_References","APP_GET_List","TRN_POST_Incremental","ACC_GET_List","TRN_POST_Reauthorize","ACC_GET_Single_Platform","GET_Single","INS_POST_Query","TRN_POST_Capture_Multiple","TRN_POST_Authorize","TRN_POST_Split","VER_POST_Verify","ACC_GET_Single","TRN_POST_Refund","TRN_POST_Adjust","TRN_GET_Single","AUT_POST_Results","APP_POST_Search_PFCValidate","TRN_POST_Hold","TRN_POST_Initiate","TRN_POST_Refund_Standalone","AUT_GET_List","AUT_GET_Single","APP_GET_Single","ACT_POST_Auto_Action","TRN_POST_Release","AUT_POST_Initiate","AUT_POST_Check_Availability","DEV_POST_Sync","ACT_POST_Multiple","CCS_POST_DCC","PFC_GET_List","BAT_POST_Close","TRN_POST_Reverse","TRN_POST_Confirm","TRN_POST_Capture","PFC_GET_Single","ACT_GET_Single","TRN_POST_Force","TRN_GET_List","ACT_GET_List"]},{"id":"TRA_c9967ad7d8ec4b46b6dd44a61cde9a91","name":"transaction_processing","permissions":["TRN_GET_Platform_References","APP_GET_List","TRN_POST_Incremental","LNK_PATCH_Edit","ACT_GET_Single_Logs","ACC_GET_List","LNK_POST_Create","LNK_GET_List","TRN_POST_Capture_Multiple","TRN_POST_Split","ACC_GET_Single","DEV_GET_Single","AUT_POST_Results","APP_POST_Search_PFCValidate","TRN_POST_Hold","TRN_POST_Refund_Standalone","ACT_POST_Auto_Action","DEV_GET_List","AUT_POST_Initiate","LNK_POST_Expire","DEV_POST_Sync","ACT_POST_Multiple","CCS_POST_DCC","BIN_GET_Details","BAT_POST_Close","INS_GET_List","TRN_POST_Capture","PFC_GET_Single","DEV_POST_Create","BAT_GET_Single","INS_GET_Single","ACC_GET_Single_Platform","TRN_POST_Reauthorize","GET_Single","INS_POST_Query","TRN_POST_Authorize","VER_POST_Verify","TRN_POST_Refund","TRN_POST_Adjust","TRN_GET_Single","TRN_POST_Initiate","LNK_GET_Single","APP_GET_Single","TRN_POST_Release","AUT_POST_Check_Availability","PFC_GET_List","TRN_POST_Confirm","TRN_POST_Reverse","TRN_POST_Force","ACT_GET_Single","TRN_GET_List","ACT_GET_List"]},{"id":"TRA_fffbce16019643a5a634cf68383b274a","name":"pay_link_hpp","permissions":["BAT_GET_Single","APP_GET_List","TRN_POST_Incremental","LNK_PATCH_Edit","ACC_GET_List","TRN_POST_Reauthorize","LNK_POST_Create","ACC_GET_Single_Platform","GET_Single","LNK_GET_List","INS_POST_Query","TRN_POST_Capture_Multiple","TRN_POST_Authorize","TRN_POST_Split","VER_POST_Verify","ACC_GET_Single","TRN_POST_Refund","TRN_POST_Adjust","TRN_GET_Single","AUT_POST_Results","APP_POST_Search_PFCValidate","TRN_POST_Hold","TRN_POST_Initiate","TRN_POST_Refund_Standalone","AUT_GET_List","LNK_GET_Single","AUT_GET_Single","TRN_POST_Release","ACT_POST_Auto_Action","APP_GET_Single","LNK_POST_Expire","AUT_POST_Initiate","AUT_POST_Check_Availability","DEV_POST_Sync","ACT_POST_Multiple","CCS_POST_DCC","PFC_GET_List","BAT_POST_Close","TRN_POST_Confirm","TRN_POST_Reverse","PFC_GET_Single","TRN_POST_Capture","TRN_POST_Force","ACT_GET_Single","TRN_GET_List","ACT_GET_List"]},{"id":"TRA_2f92c641eb7f43449541a038baea9154","name":"dcc_rate","permissions":["TRN_GET_Platform_References","APP_GET_List","TRN_POST_Incremental","LNK_PATCH_Edit","ACT_GET_Single_Logs","APP_PATCH_Edit","APP_POST_Create","ACC_GET_List","LNK_POST_Create","LNK_GET_List","TRN_POST_Capture_Multiple","TRN_POST_Split","ACC_GET_Single","DEV_GET_Single","APP_POST_Search_PFCValidate","AUT_POST_Results","TRN_POST_Hold","TRN_POST_Refund_Standalone","AUT_GET_List","AUT_GET_Single","ACT_POST_Auto_Action","DEV_GET_List","AUT_POST_Initiate","LNK_POST_Expire","DEV_POST_Sync","ACT_POST_Multiple","BIN_GET_Details","CCS_POST_DCC","INS_GET_List","BAT_POST_Close","PFC_GET_Single","TRN_POST_Capture","DEV_POST_Create","BAT_GET_Single","CCS_GET_Bin_Ranges","INS_GET_Single","TRN_POST_Reauthorize","ACC_GET_Single_Platform","GET_Single","INS_POST_Query","TRN_POST_Authorize","VER_POST_Verify","ACC_PATCH_Edit","TRN_POST_Adjust","TRN_POST_Refund","TRN_GET_Single","TRN_POST_Initiate","APP_GET_Single_Key","LNK_GET_Single","APP_GET_Single","TRN_POST_Release","AUT_POST_Check_Availability","PFC_GET_List","TRN_POST_Reverse","TRN_POST_Confirm","TRN_POST_Force","ACT_GET_Single","TRN_GET_List","ACT_GET_List"]},{"id":"TRA_e50028826456453db3d127145655de12","name":"paylink","permissions":["LNK_POST_Expire","LNK_POST_Create","LNK_GET_List","LNK_GET_Single","LNK_PATCH_Edit","ACT_POST_Auto_Action"]},{"id":"TRA_f6308c94595443459aff51a40acc0a2e","name":"90916923","permissions":["BAT_GET_Single","TRN_GET_Platform_References","APP_GET_List","TRN_POST_Incremental","ACC_GET_List","ACC_GET_Single_Platform","TRN_POST_Reauthorize","GET_Single","INS_POST_Query","TRN_POST_Capture_Multiple","TRN_POST_Authorize","TRN_POST_Split","VER_POST_Verify","ACC_GET_Single","TRN_POST_Refund","TRN_POST_Adjust","DEV_GET_Single","TRN_GET_Single","AUT_POST_Results","APP_POST_Search_PFCValidate","TRN_POST_Hold","TRN_POST_Initiate","TRN_POST_Refund_Standalone","AUT_GET_List","AUT_GET_Single","TRN_POST_Release","APP_GET_Single","ACT_POST_Auto_Action","DEV_GET_List","AUT_POST_Initiate","DEV_POST_Sync","AUT_POST_Check_Availability","ACT_POST_Multiple","CCS_POST_DCC","PFC_GET_List","BAT_POST_Close","TRN_POST_Confirm","TRN_POST_Reverse","PFC_GET_Single","TRN_POST_Capture","TRN_POST_Force","ACT_GET_Single","DEV_POST_Create","TRN_GET_List","ACT_GET_List"]},{"id":"TRA_ee3d0421f9d548398c15fd2bb99b758d","name":"MitC","permissions":["BAT_GET_Single","TRN_GET_Platform_References","APP_GET_List","TRN_POST_Incremental","ACC_GET_List","ACC_GET_Single_Platform","TRN_POST_Reauthorize","GET_Single","INS_POST_Query","TRN_POST_Capture_Multiple","TRN_POST_Split","TRN_POST_Authorize","VER_POST_Verify","ACC_GET_Single","TRN_POST_Adjust","TRN_POST_Refund","DEV_GET_Single","TRN_GET_Single","AUT_POST_Results","APP_POST_Search_PFCValidate","TRN_POST_Hold","TRN_POST_Initiate","TRN_POST_Refund_Standalone","AUT_GET_List","AUT_GET_Single","ACT_POST_Auto_Action","TRN_POST_Release","APP_GET_Single","DEV_GET_List","AUT_POST_Initiate","DEV_POST_Sync","AUT_POST_Check_Availability","ACT_POST_Multiple","CCS_POST_DCC","PFC_GET_List","BAT_POST_Close","TRN_POST_Reverse","TRN_POST_Confirm","PFC_GET_Single","TRN_POST_Capture","ACT_GET_Single","TRN_POST_Force","DEV_POST_Create","TRN_GET_List","ACT_GET_List"]},{"id":"TRA_bed12bb347764af2a6e90707e43abe80","name":"90916398","permissions":["BAT_GET_Single","TRN_GET_Platform_References","APP_GET_List","TRN_POST_Incremental","ACC_GET_List","TRN_POST_Reauthorize","ACC_GET_Single_Platform","GET_Single","INS_POST_Query","TRN_POST_Capture_Multiple","TRN_POST_Split","TRN_POST_Authorize","VER_POST_Verify","ACC_GET_Single","TRN_POST_Refund","TRN_POST_Adjust","DEV_GET_Single","TRN_GET_Single","APP_POST_Search_PFCValidate","AUT_POST_Results","TRN_POST_Hold","TRN_POST_Initiate","TRN_POST_Refund_Standalone","AUT_GET_List","AUT_GET_Single","APP_GET_Single","ACT_POST_Auto_Action","TRN_POST_Release","DEV_GET_List","AUT_POST_Initiate","AUT_POST_Check_Availability","DEV_POST_Sync","ACT_POST_Multiple","CCS_POST_DCC","PFC_GET_List","BAT_POST_Close","TRN_POST_Reverse","TRN_POST_Confirm","TRN_POST_Capture","PFC_GET_Single","ACT_GET_Single","TRN_POST_Force","TRN_GET_List","DEV_POST_Create","ACT_GET_List"]},{"id":"TRA_2814074473414976871075ae18e44f62","name":"OpenBanking_VT","permissions":["BAT_GET_Single","TRN_GET_Platform_References","APP_GET_List","TRN_POST_Incremental","ACT_GET_Single_Logs","APP_PATCH_Edit","ACC_GET_List","APP_POST_Create","TRN_POST_Reauthorize","ACC_GET_Single_Platform","GET_Single","INS_POST_Query","TRN_POST_Capture_Multiple","TRN_POST_Split","TRN_POST_Authorize","VER_POST_Verify","ACC_GET_Single","ACC_PATCH_Edit","TRN_POST_Refund","TRN_POST_Adjust","TRN_GET_Single","APP_POST_Search_PFCValidate","AUT_POST_Results","TRN_POST_Hold","TRN_POST_Initiate","TRN_POST_Refund_Standalone","AUT_GET_List","APP_GET_Single_Key","AUT_GET_Single","ACT_POST_Auto_Action","TRN_POST_Release","APP_GET_Single","AUT_POST_Initiate","AUT_POST_Check_Availability","DEV_POST_Sync","ACT_POST_Multiple","CCS_POST_DCC","PFC_GET_List","BAT_POST_Close","TRN_POST_Confirm","TRN_POST_Reverse","PFC_GET_Single","TRN_POST_Capture","ACT_GET_Single","TRN_POST_Force","TRN_GET_List","ACT_GET_List"]},{"id":"TRA_baa3d4f50fda4d7c9341815c79576f27","name":"dcc","permissions":["TRN_GET_Platform_References","APP_GET_List","TRN_POST_Incremental","LNK_PATCH_Edit","ACT_GET_Single_Logs","APP_PATCH_Edit","ACC_GET_List","APP_POST_Create","LNK_POST_Create","LNK_GET_List","TRN_POST_Capture_Multiple","TRN_POST_Split","ACC_GET_Single","DEV_GET_Single","AUT_POST_Results","APP_POST_Search_PFCValidate","TRN_POST_Hold","TRN_POST_Refund_Standalone","AUT_GET_List","AUT_GET_Single","ACT_POST_Auto_Action","DEV_GET_List","LNK_POST_Expire","AUT_POST_Initiate","DEV_POST_Sync","ACT_POST_Multiple","BIN_GET_Details","CCS_POST_DCC","BAT_POST_Close","INS_GET_List","TRN_POST_Capture","PFC_GET_Single","DEV_POST_Create","BAT_GET_Single","INS_GET_Single","CCS_GET_Bin_Ranges","TRN_POST_Reauthorize","ACC_GET_Single_Platform","GET_Single","INS_POST_Query","TRN_POST_Authorize","VER_POST_Verify","ACC_PATCH_Edit","TRN_POST_Refund","TRN_POST_Adjust","TRN_GET_Single","TRN_POST_Initiate","APP_GET_Single_Key","LNK_GET_Single","TRN_POST_Release","APP_GET_Single","AUT_POST_Check_Availability","PFC_GET_List","TRN_POST_Reverse","TRN_POST_Confirm","ACT_GET_Single","TRN_POST_Force","TRN_GET_List","ACT_GET_List"]},{"id":"TKA_b3a46f0f351f43cfad20acf5c32fea50","name":"tokenization","permissions":["PMT_POST_Create_Single","PYR_GET_Single","APP_GET_List","PMT_POST_Detokenize","PMT_POST_Search","ACT_GET_Single_Logs","APP_PATCH_Edit","ACC_GET_List","APP_POST_Create","ACC_GET_Single_Platform","GET_Single","PYR_GET_List","ACC_GET_Single","APP_POST_Search_PFCValidate","APP_GET_Single_Key","ACT_POST_Auto_Action","APP_GET_Single","PMT_GET_List","PMT_POST_Create","ACT_POST_Multiple","PMT_Delete","PFC_GET_List","PMT_GET_Single","PMT_PATCH_Edit","PYR_POST_Create","PFC_GET_Single","ACT_GET_Single","PYR_POST_Edit","ACT_GET_List"]},{"id":"DIA_d4f75884b1e54ae4a5e904155f629f26","name":"dispute_management","permissions":["GET_Single","DIS_POST_Challenge","ACT_POST_Multiple","ACC_GET_Single","DIS_POST_Accept","DIS_GET_Lists","ACT_GET_Single","ACT_GET_List","DIS_GET_Single","ACC_GET_List"]},{"id":"DAA_fabf29a777724d83998f6cc4747b7d9a","name":"settlement_reporting","permissions":["APP_GET_List","ACT_GET_Single_Logs","APP_PATCH_Edit","TRN_GET_List_Funded","ACC_GET_List","APP_POST_Create","ACC_GET_Single_Platform","GET_Single","DEP_GET_List","ACC_GET_Single","APP_POST_Search_PFCValidate","RPT_GET_List","DIS_GET_List_Funded","APP_GET_Single_Key","DIS_GET_Single_Funded","FND_GET_List","ACT_POST_Auto_Action","APP_GET_Single","ACT_POST_Multiple","TRN_GET_Single_Funded","PFC_GET_List","RPT_GET_Monthly_Fees_List","TRN_GET_List_Funded_Fees","PFC_GET_Single","ACT_GET_Single","DEP_GET_Single","ACT_GET_List"]},{"id":"MMA_0c4672f85d13450ba5655df2ffa30cbc","name":"my_merchants","permissions":["APP_GET_List","ACT_GET_Single_Logs","ACC_GET_List","MER_POST_Create","MER_ACT_GET_Single_Logs","MER_HLD","ACC_GET_Single","MER_TRN","MER_PFC","MER_LNK","ACT_POST_Auto_Action","MER_TRF","MER_ACT_POST_Multiple","ACT_POST_Multiple","MER_AUT","MER_GET_List","MER_GET_Single","MER_ACC_POST_Create","PFC_GET_Single","MER_DOC","MER_ACT","MER_CCS","MER_TRN_GET_Platform_References","MER_BIN","ACC_GET_Single_Platform","MER_PMT_POST_Detokenize","MER_VER","MER_APP","GET_Single","MER_RAS","MER_ACC_PATCH_Edit","MER_APP_GET_Single_Key","MER_FND","MER_REL","ADD_GET_List","MER_PMT","MER_BAT","MER_DEV","APP_GET_Single_Key","MER_INS","MER_ACC_GET_Single_Platform","APP_GET_Single","MER_ACC","MER_TRN_POST_Force","PFC_GET_List","MER_TRN_POST_Refund_Standalone","PFC_PATCH_Edit","ACT_GET_Single","MER_PATCH_Edit","ACT_GET_List"]},{"id":"RAA_972cdb3eea37429786ae3afc0181d457","name":"EOS_RiskAssessment","permissions":["APP_POST_Search_PFCValidate","GET_Single","ACC_GET_Single","ACT_POST_Auto_Action","RAS_POST_Create","ACC_GET_List"]},{"id":"RAA_345a9023c0824a4893ba44715af29337","name":"risk_assessment1","permissions":["GET_Single","APP_POST_Search_PFCValidate","PFC_GET_List","ACC_GET_Single","PFC_GET_Single","RAS_POST_Create","ACC_GET_List"]}]
+                },
+                "app_id" : "3YcQUDI9IrdATLL2G6i6PqWdzXegNKUc",
+                "app_name" : "rotowash",
+                "time_created" : "2025-03-18T11:49:12.525Z",
+                "seconds_to_expire" : 86399,
+                "email" : "tobie@connecting-dots.uk"
+            }
+        
+[2025-03-18 11:49:12.770247] [info] Response END
+[2025-03-18 11:49:12.770262] [info] Request/Response END
+[2025-03-18 11:49:12.770275] [info] =============================================
+[2025-03-18 11:49:12.781481] [info] Request/Response START
+[2025-03-18 11:49:12.781543] [info] Request START
+[2025-03-18 11:49:12.781553] [info] Request verb: POST
+[2025-03-18 11:49:12.781559] [info] Request endpoint: https://apis.sandbox.globalpay.com/ucp/transactions
+[2025-03-18 11:49:12.781575] [info] Request headers: 
+    0: 'x-gp-platform: wordpress;version=6.7.1;woocommerce;version=9.7.1'
+    1: 'x-gp-extension: globalpayments-woocommerce;version=1.12.1'
+    2: 'X-GP-Version: 2021-03-22'
+    3: 'Accept: application/json'
+    4: 'Accept-Encoding: gzip'
+    5: 'x-gp-sdk: php;version=8.0.1'
+    6: 'Content-Type: application/json'
+    7: 'Content-Length: 310'
+    8: 'Authorization: Bearer HTYlTnhnsUFLN4GXj0fEL3lfpVXz'
+[2025-03-18 11:49:12.781611] [info] Request body: {"account_name":"Rotowas","channel":"CNP","country":"GB","type":"SALE","capture_mode":"AUTO","amount":"188880","currency":"GBP","reference":"4c8ae486-cb06-49f4-a6e1-95854f92615c","order":{"reference":"10177"},"payment_method":{"id":"PMT_ad79ed27-9691-4de6-a32d-562324057487","entry_mode":"ECOM","name":"Test"}}
+[2025-03-18 11:49:12.781619] [info] REQUEST END
+[2025-03-18 11:49:12.894311] [info] Response START
+[2025-03-18 11:49:12.894385] [info] Status code: 403
+[2025-03-18 11:49:12.894416] [info] Response body: 
+            {
+               "error_code":"ACTION_NOT_AUTHORIZED",
+               "detailed_error_code":"40003",
+               "detailed_error_description":"Access token and merchant info do not match"
+            }
+            
+[2025-03-18 11:49:12.894426] [info] Response END
+[2025-03-18 11:49:12.894433] [info] Request/Response END
+[2025-03-18 11:49:12.894440] [info] =============================================
+[2025-03-18 11:49:12.895747] [info] Exception START
+[2025-03-18 11:49:12.895828] [info] Response headers: 
+    0: 'HTTP/1.1 403 Forbidden
+    Date: Tue, 18 Mar 2025 11:49:12 GMT
+    Content-Type: application/json
+    Transfer-Encoding: chunked
+    Connection: keep-alive
+    Accept: application/json
+    X-GP-Version: 2021-03-22
+    X-GP-Idempotency: 
+    x_global_transaction_id: rrt-6d518fe6-5ec1-4535-84e2-c98276228d6dwih25
+    x_global_transaction_id_source: gp-apigee
+    Cache-Control: no-cache, no-store, must-revalidate
+    X-Content-Type-Options: nosniff
+    Access-Control-Allow-Origin: 
+    Access-Control-Allow-Headers: origin, apikey, apienv, authorization, Authorization, x-requested-with, accept, content-type, username, x-gp-version,x-gp-library,X-GP-Idempotency,x-gp-idempotency,X-GP-IDEMPOTENCY
+    Access-Control-Max-Age: 3628800
+    Access-Control-Allow-Methods: GET, PUT, POST, DELETE, PATCH, OPTIONS
+    Access-Control-Allow-Credentials: true
+    Pragma: no-cache
+    Content-Encoding: gzip
+    Strict-Transport-Security: max-age=31536000; includeSubDomains
+    
+    '
+[2025-03-18 11:49:12.895864] [info] Error occurred while communicating with the gateway
+[2025-03-18 11:49:12.895874] [info] Exception type: GlobalPayments\Api\Entities\Exceptions\GatewayException
+[2025-03-18 11:49:12.895884] [info] Exception message: Status Code: ACTION_NOT_AUTHORIZED - Access token and merchant info do not match
+[2025-03-18 11:49:12.895891] [info] Exception END
+[2025-03-18 11:49:12.895898] [info] =============================================
+[2025-03-18 11:57:10.158476] [info] Request/Response START
+[2025-03-18 11:57:10.158581] [info] Request START
+[2025-03-18 11:57:10.158591] [info] Request verb: POST
+[2025-03-18 11:57:10.158598] [info] Request endpoint: https://apis.sandbox.globalpay.com/ucp/accesstoken
+[2025-03-18 11:57:10.158606] [info] Request headers: 
+    0: 'x-gp-platform: wordpress;version=6.7.1;woocommerce;version=9.7.1'
+    1: 'x-gp-extension: globalpayments-woocommerce;version=1.12.1'
+    2: 'X-GP-Version: 2021-03-22'
+    3: 'Accept: application/json'
+    4: 'Accept-Encoding: gzip'
+    5: 'x-gp-sdk: php;version=8.0.1'
+    6: 'Content-Type: application/json'
+    7: 'Content-Length: 296'
+[2025-03-18 11:57:10.158730] [info] Request body: {"app_id":"3YcQUDI9IrdATLL2G6i6PqWdzXegNKUc","nonce":"2025-03-18T11:57:10+00:00","secret":"cc993e2f4970020b16e13af89cef4d762b532f2d050514875144ad8653ebc35430a4d0c33a6bee5abb30317fc719fe707b1e6f5eb0dfd7027478762f4ea147af","grant_type":"client_credentials","permissions":["PMT_POST_Create_Single"]}
+[2025-03-18 11:57:10.158751] [info] REQUEST END
+[2025-03-18 11:57:10.981815] [info] Response START
+[2025-03-18 11:57:10.981898] [info] Status code: 200
+[2025-03-18 11:57:10.982029] [info] Response body: 
+            {
+                "token" : "hX5Lq7t5q9A0mH6kGhNdcedGWvG1",
+                "type" : "Bearer",
+                "scope" : {
+                "merchant_id":"MER_7e3e2c7df34f42819b3edee31022ee3f",
+                "merchant_name":"Sandbox_merchant_3",
+                "accounts":[{"id":"TKA_b3a46f0f351f43cfad20acf5c32fea50","name":"tokenization","permissions":["PMT_POST_Create_Single"]}]
+                },
+                "app_id" : "3YcQUDI9IrdATLL2G6i6PqWdzXegNKUc",
+                "app_name" : "rotowash",
+                "time_created" : "2025-03-18T11:57:10.504Z",
+                "seconds_to_expire" : 86399,
+                "email" : "tobie@connecting-dots.uk"
+            }
+        
+[2025-03-18 11:57:10.982053] [info] Response END
+[2025-03-18 11:57:10.982065] [info] Request/Response END
+[2025-03-18 11:57:10.982080] [info] =============================================
+[2025-03-18 11:57:13.092547] [info] Request/Response START
+[2025-03-18 11:57:13.092642] [info] Request START
+[2025-03-18 11:57:13.092653] [info] Request verb: POST
+[2025-03-18 11:57:13.092659] [info] Request endpoint: https://apis.sandbox.globalpay.com/ucp/accesstoken
+[2025-03-18 11:57:13.092667] [info] Request headers: 
+    0: 'x-gp-platform: wordpress;version=6.7.1;woocommerce;version=9.7.1'
+    1: 'x-gp-extension: globalpayments-woocommerce;version=1.12.1'
+    2: 'X-GP-Version: 2021-03-22'
+    3: 'Accept: application/json'
+    4: 'Accept-Encoding: gzip'
+    5: 'x-gp-sdk: php;version=8.0.1'
+    6: 'Content-Type: application/json'
+    7: 'Content-Length: 296'
+[2025-03-18 11:57:13.092768] [info] Request body: {"app_id":"3YcQUDI9IrdATLL2G6i6PqWdzXegNKUc","nonce":"2025-03-18T11:57:13+00:00","secret":"d1cc4f43f81d6070f633d9c5346271a53a3fcf6b8a96b5ff39e06282b97945921a6416e4be731eb91b277de64cfbce7e0b61cc17b2518aca65745d1195eca680","grant_type":"client_credentials","permissions":["PMT_POST_Create_Single"]}
+[2025-03-18 11:57:13.092777] [info] REQUEST END
+[2025-03-18 11:57:13.799688] [info] Response START
+[2025-03-18 11:57:13.799756] [info] Status code: 200
+[2025-03-18 11:57:13.799854] [info] Response body: 
+            {
+                "token" : "OyE5Gci5EKwyMzRiwQ6d9KRNad2o",
+                "type" : "Bearer",
+                "scope" : {
+                "merchant_id":"MER_7e3e2c7df34f42819b3edee31022ee3f",
+                "merchant_name":"Sandbox_merchant_3",
+                "accounts":[{"id":"TKA_b3a46f0f351f43cfad20acf5c32fea50","name":"tokenization","permissions":["PMT_POST_Create_Single"]}]
+                },
+                "app_id" : "3YcQUDI9IrdATLL2G6i6PqWdzXegNKUc",
+                "app_name" : "rotowash",
+                "time_created" : "2025-03-18T11:57:13.319Z",
+                "seconds_to_expire" : 86399,
+                "email" : "tobie@connecting-dots.uk"
+            }
+        
+[2025-03-18 11:57:13.799875] [info] Response END
+[2025-03-18 11:57:13.799889] [info] Request/Response END
+[2025-03-18 11:57:13.799905] [info] =============================================
+[2025-03-18 11:57:23.216869] [info] Request/Response START
+[2025-03-18 11:57:23.216986] [info] Request START
+[2025-03-18 11:57:23.217005] [info] Request verb: POST
+[2025-03-18 11:57:23.217021] [info] Request endpoint: https://apis.sandbox.globalpay.com/ucp/accesstoken
+[2025-03-18 11:57:23.217032] [info] Request headers: 
+    0: 'x-gp-platform: wordpress;version=6.7.1;woocommerce;version=9.7.1'
+    1: 'x-gp-extension: globalpayments-woocommerce;version=1.12.1'
+    2: 'X-GP-Version: 2021-03-22'
+    3: 'Accept: application/json'
+    4: 'Accept-Encoding: gzip'
+    5: 'x-gp-sdk: php;version=8.0.1'
+    6: 'Content-Type: application/json'
+    7: 'Content-Length: 296'
+[2025-03-18 11:57:23.217152] [info] Request body: {"app_id":"3YcQUDI9IrdATLL2G6i6PqWdzXegNKUc","nonce":"2025-03-18T11:57:23+00:00","secret":"4ac91a6f3ae293dc470f16e6b7628e70ecb2f7555f00afbec19c4f3cddd7f9eb15b098a42a9b170465af5ad77cf0d7223d7bd05cd859f013960e21eead106f67","grant_type":"client_credentials","permissions":["PMT_POST_Create_Single"]}
+[2025-03-18 11:57:23.217170] [info] REQUEST END
+[2025-03-18 11:57:23.721030] [info] Response START
+[2025-03-18 11:57:23.721103] [info] Status code: 200
+[2025-03-18 11:57:23.721544] [info] Response body: 
+            {
+                "token" : "Ia7PiyQA3XAj9o9lVIV8e9TP4yrP",
+                "type" : "Bearer",
+                "scope" : {
+                "merchant_id":"MER_7e3e2c7df34f42819b3edee31022ee3f",
+                "merchant_name":"Sandbox_merchant_3",
+                "accounts":[{"id":"TKA_b3a46f0f351f43cfad20acf5c32fea50","name":"tokenization","permissions":["PMT_POST_Create_Single"]}]
+                },
+                "app_id" : "3YcQUDI9IrdATLL2G6i6PqWdzXegNKUc",
+                "app_name" : "rotowash",
+                "time_created" : "2025-03-18T11:57:23.485Z",
+                "seconds_to_expire" : 86399,
+                "email" : "tobie@connecting-dots.uk"
+            }
+        
+[2025-03-18 11:57:23.721606] [info] Response END
+[2025-03-18 11:57:23.721621] [info] Request/Response END
+[2025-03-18 11:57:23.721631] [info] =============================================
+[2025-03-18 11:57:29.367480] [info] Request/Response START
+[2025-03-18 11:57:29.367583] [info] Request START
+[2025-03-18 11:57:29.367593] [info] Request verb: POST
+[2025-03-18 11:57:29.367600] [info] Request endpoint: https://apis.sandbox.globalpay.com/ucp/accesstoken
+[2025-03-18 11:57:29.367608] [info] Request headers: 
+    0: 'x-gp-platform: wordpress;version=6.7.1;woocommerce;version=9.7.1'
+    1: 'x-gp-extension: globalpayments-woocommerce;version=1.12.1'
+    2: 'X-GP-Version: 2021-03-22'
+    3: 'Accept: application/json'
+    4: 'Accept-Encoding: gzip'
+    5: 'x-gp-sdk: php;version=8.0.1'
+    6: 'Content-Type: application/json'
+    7: 'Content-Length: 296'
+[2025-03-18 11:57:29.367724] [info] Request body: {"app_id":"3YcQUDI9IrdATLL2G6i6PqWdzXegNKUc","nonce":"2025-03-18T11:57:29+00:00","secret":"26e735c0b5812cba755da9ffbbdb4b26290e8fd7e15688ab9698b6ae7a570d5695fc8c04c79063b810983186128bdb99f964d6d9ea5313b4059db460df390c84","grant_type":"client_credentials","permissions":["PMT_POST_Create_Single"]}
+[2025-03-18 11:57:29.367733] [info] REQUEST END
+[2025-03-18 11:57:29.855074] [info] Response START
+[2025-03-18 11:57:29.855142] [info] Status code: 200
+[2025-03-18 11:57:29.855259] [info] Response body: 
+            {
+                "token" : "5mjwrp0vfIpjseIkBzAUEJblb282",
+                "type" : "Bearer",
+                "scope" : {
+                "merchant_id":"MER_7e3e2c7df34f42819b3edee31022ee3f",
+                "merchant_name":"Sandbox_merchant_3",
+                "accounts":[{"id":"TKA_b3a46f0f351f43cfad20acf5c32fea50","name":"tokenization","permissions":["PMT_POST_Create_Single"]}]
+                },
+                "app_id" : "3YcQUDI9IrdATLL2G6i6PqWdzXegNKUc",
+                "app_name" : "rotowash",
+                "time_created" : "2025-03-18T11:57:29.627Z",
+                "seconds_to_expire" : 86399,
+                "email" : "tobie@connecting-dots.uk"
+            }
+        
+[2025-03-18 11:57:29.855287] [info] Response END
+[2025-03-18 11:57:29.855297] [info] Request/Response END
+[2025-03-18 11:57:29.855308] [info] =============================================
+[2025-03-18 11:57:55.462500] [info] Request/Response START
+[2025-03-18 11:57:55.462584] [info] Request START
+[2025-03-18 11:57:55.462594] [info] Request verb: POST
+[2025-03-18 11:57:55.462601] [info] Request endpoint: https://apis.sandbox.globalpay.com/ucp/accesstoken
+[2025-03-18 11:57:55.462610] [info] Request headers: 
+    0: 'x-gp-platform: wordpress;version=6.7.1;woocommerce;version=9.7.1'
+    1: 'x-gp-extension: globalpayments-woocommerce;version=1.12.1'
+    2: 'X-GP-Version: 2021-03-22'
+    3: 'Accept: application/json'
+    4: 'Accept-Encoding: gzip'
+    5: 'x-gp-sdk: php;version=8.0.1'
+    6: 'Content-Type: application/json'
+    7: 'Content-Length: 296'
+[2025-03-18 11:57:55.462730] [info] Request body: {"app_id":"3YcQUDI9IrdATLL2G6i6PqWdzXegNKUc","nonce":"2025-03-18T11:57:55+00:00","secret":"e882f52dd4c3d541b4d20a66bf0b1baeb024a456e1cdc688dca7a0466e8f3a76c465219fd3997dd0bc83c4ace2e18d2ba0ef28293bd023389da110c6462926df","grant_type":"client_credentials","permissions":["PMT_POST_Create_Single"]}
+[2025-03-18 11:57:55.462749] [info] REQUEST END
+[2025-03-18 11:57:55.962538] [info] Response START
+[2025-03-18 11:57:55.962610] [info] Status code: 200
+[2025-03-18 11:57:55.962693] [info] Response body: 
+            {
+                "token" : "ftie4saisgqdBu3aMXaBQwLlp1na",
+                "type" : "Bearer",
+                "scope" : {
+                "merchant_id":"MER_7e3e2c7df34f42819b3edee31022ee3f",
+                "merchant_name":"Sandbox_merchant_3",
+                "accounts":[{"id":"TKA_b3a46f0f351f43cfad20acf5c32fea50","name":"tokenization","permissions":["PMT_POST_Create_Single"]}]
+                },
+                "app_id" : "3YcQUDI9IrdATLL2G6i6PqWdzXegNKUc",
+                "app_name" : "rotowash",
+                "time_created" : "2025-03-18T11:57:55.739Z",
+                "seconds_to_expire" : 86399,
+                "email" : "tobie@connecting-dots.uk"
+            }
+        
+[2025-03-18 11:57:55.962711] [info] Response END
+[2025-03-18 11:57:55.962723] [info] Request/Response END
+[2025-03-18 11:57:55.962737] [info] =============================================
+[2025-03-18 11:57:57.871999] [info] Request/Response START
+[2025-03-18 11:57:57.872098] [info] Request START
+[2025-03-18 11:57:57.872108] [info] Request verb: POST
+[2025-03-18 11:57:57.872117] [info] Request endpoint: https://apis.sandbox.globalpay.com/ucp/accesstoken
+[2025-03-18 11:57:57.872124] [info] Request headers: 
+    0: 'x-gp-platform: wordpress;version=6.7.1;woocommerce;version=9.7.1'
+    1: 'x-gp-extension: globalpayments-woocommerce;version=1.12.1'
+    2: 'X-GP-Version: 2021-03-22'
+    3: 'Accept: application/json'
+    4: 'Accept-Encoding: gzip'
+    5: 'x-gp-sdk: php;version=8.0.1'
+    6: 'Content-Type: application/json'
+    7: 'Content-Length: 296'
+[2025-03-18 11:57:57.872235] [info] Request body: {"app_id":"3YcQUDI9IrdATLL2G6i6PqWdzXegNKUc","nonce":"2025-03-18T11:57:57+00:00","secret":"149eb5343d35ba968d788cd15545e6e906e05fb3912dd4d6082ae78df55dff43223b06f2eb33090510dfa833461318074a116e5d31e88a8a5ac200bbc4280553","grant_type":"client_credentials","permissions":["PMT_POST_Create_Single"]}
+[2025-03-18 11:57:57.872243] [info] REQUEST END
+[2025-03-18 11:57:58.467917] [info] Response START
+[2025-03-18 11:57:58.468003] [info] Status code: 200
+[2025-03-18 11:57:58.468113] [info] Response body: 
+            {
+                "token" : "FyQGXIee4G4txnT3qUxqNq2Toskl",
+                "type" : "Bearer",
+                "scope" : {
+                "merchant_id":"MER_7e3e2c7df34f42819b3edee31022ee3f",
+                "merchant_name":"Sandbox_merchant_3",
+                "accounts":[{"id":"TKA_b3a46f0f351f43cfad20acf5c32fea50","name":"tokenization","permissions":["PMT_POST_Create_Single"]}]
+                },
+                "app_id" : "3YcQUDI9IrdATLL2G6i6PqWdzXegNKUc",
+                "app_name" : "rotowash",
+                "time_created" : "2025-03-18T11:57:58.230Z",
+                "seconds_to_expire" : 86399,
+                "email" : "tobie@connecting-dots.uk"
+            }
+        
+[2025-03-18 11:57:58.468143] [info] Response END
+[2025-03-18 11:57:58.468157] [info] Request/Response END
+[2025-03-18 11:57:58.468168] [info] =============================================
+[2025-03-18 11:58:20.546869] [info] Request/Response START
+[2025-03-18 11:58:20.546971] [info] Request START
+[2025-03-18 11:58:20.546982] [info] Request verb: POST
+[2025-03-18 11:58:20.546989] [info] Request endpoint: https://apis.sandbox.globalpay.com/ucp/accesstoken
+[2025-03-18 11:58:20.546997] [info] Request headers: 
+    0: 'x-gp-platform: wordpress;version=6.7.1;woocommerce;version=9.7.1'
+    1: 'x-gp-extension: globalpayments-woocommerce;version=1.12.1'
+    2: 'X-GP-Version: 2021-03-22'
+    3: 'Accept: application/json'
+    4: 'Accept-Encoding: gzip'
+    5: 'x-gp-sdk: php;version=8.0.1'
+    6: 'Content-Type: application/json'
+    7: 'Content-Length: 255'
+[2025-03-18 11:58:20.547163] [info] Request body: {"app_id":"3YcQUDI9IrdATLL2G6i6PqWdzXegNKUc","nonce":"2025-03-18T11:58:20+00:00","secret":"6a675465d83b83dae28c2fdb04cd4acbd04124712d21b6418322ad719855274afb40bbd4f3d8f8a83267fbb3e6d814c1c8f9601cfa8c39f8569e111505fa031d","grant_type":"client_credentials"}
+[2025-03-18 11:58:20.547180] [info] REQUEST END
+[2025-03-18 11:58:20.988082] [info] Response START
+[2025-03-18 11:58:20.988713] [info] Status code: 200
+[2025-03-18 11:58:20.988991] [info] Response body: 
+            {
+                "token" : "OdpDHAAZpLGvA9QlnXZGGmuMoZir",
+                "type" : "Bearer",
+                "scope" : {
+                "merchant_id":"MER_7e3e2c7df34f42819b3edee31022ee3f",
+                "merchant_name":"Sandbox_merchant_3",
+                "accounts":[{"id":"TRA_e30e4de8bb3e44dda8df87c74868587c","name":"dcc_p","permissions":["TRN_GET_Platform_References","APP_GET_List","TRN_POST_Incremental","LNK_PATCH_Edit","ACT_GET_Single_Logs","APP_PATCH_Edit","ACC_GET_List","APP_POST_Create","LNK_POST_Create","LNK_GET_List","TRN_POST_Capture_Multiple","TRN_POST_Split","ACC_GET_Single","DEV_GET_Single","APP_POST_Search_PFCValidate","AUT_POST_Results","TRN_POST_Hold","TRN_POST_Refund_Standalone","AUT_GET_List","AUT_GET_Single","ACT_POST_Auto_Action","DEV_GET_List","LNK_POST_Expire","AUT_POST_Initiate","DEV_POST_Sync","ACT_POST_Multiple","CCS_POST_DCC","BIN_GET_Details","BAT_POST_Close","INS_GET_List","PFC_GET_Single","TRN_POST_Capture","DEV_POST_Create","BAT_GET_Single","INS_GET_Single","CCS_GET_Bin_Ranges","ACC_GET_Single_Platform","TRN_POST_Reauthorize","GET_Single","INS_POST_Query","TRN_POST_Authorize","VER_POST_Verify","ACC_PATCH_Edit","TRN_POST_Refund","TRN_POST_Adjust","TRN_GET_Single","TRN_POST_Initiate","APP_GET_Single_Key","LNK_GET_Single","TRN_POST_Release","APP_GET_Single","AUT_POST_Check_Availability","PFC_GET_List","TRN_POST_Confirm","TRN_POST_Reverse","TRN_POST_Force","ACT_GET_Single","TRN_GET_List","ACT_GET_List"]},{"id":"TRA_3d0862c94f474069aed409a56f42c5cf","name":"dcc_cp","permissions":["BAT_GET_Single","TRN_GET_Platform_References","APP_GET_List","TRN_POST_Incremental","ACC_GET_List","TRN_POST_Reauthorize","ACC_GET_Single_Platform","GET_Single","INS_POST_Query","TRN_POST_Capture_Multiple","TRN_POST_Authorize","TRN_POST_Split","VER_POST_Verify","ACC_GET_Single","TRN_POST_Refund","TRN_POST_Adjust","TRN_GET_Single","AUT_POST_Results","APP_POST_Search_PFCValidate","TRN_POST_Hold","TRN_POST_Initiate","TRN_POST_Refund_Standalone","AUT_GET_List","AUT_GET_Single","APP_GET_Single","ACT_POST_Auto_Action","TRN_POST_Release","AUT_POST_Initiate","AUT_POST_Check_Availability","DEV_POST_Sync","ACT_POST_Multiple","CCS_POST_DCC","PFC_GET_List","BAT_POST_Close","TRN_POST_Reverse","TRN_POST_Confirm","TRN_POST_Capture","PFC_GET_Single","ACT_GET_Single","TRN_POST_Force","TRN_GET_List","ACT_GET_List"]},{"id":"TRA_c9967ad7d8ec4b46b6dd44a61cde9a91","name":"transaction_processing","permissions":["TRN_GET_Platform_References","APP_GET_List","TRN_POST_Incremental","LNK_PATCH_Edit","ACT_GET_Single_Logs","ACC_GET_List","LNK_POST_Create","LNK_GET_List","TRN_POST_Capture_Multiple","TRN_POST_Split","ACC_GET_Single","DEV_GET_Single","AUT_POST_Results","APP_POST_Search_PFCValidate","TRN_POST_Hold","TRN_POST_Refund_Standalone","ACT_POST_Auto_Action","DEV_GET_List","AUT_POST_Initiate","LNK_POST_Expire","DEV_POST_Sync","ACT_POST_Multiple","CCS_POST_DCC","BIN_GET_Details","BAT_POST_Close","INS_GET_List","TRN_POST_Capture","PFC_GET_Single","DEV_POST_Create","BAT_GET_Single","INS_GET_Single","ACC_GET_Single_Platform","TRN_POST_Reauthorize","GET_Single","INS_POST_Query","TRN_POST_Authorize","VER_POST_Verify","TRN_POST_Refund","TRN_POST_Adjust","TRN_GET_Single","TRN_POST_Initiate","LNK_GET_Single","APP_GET_Single","TRN_POST_Release","AUT_POST_Check_Availability","PFC_GET_List","TRN_POST_Confirm","TRN_POST_Reverse","TRN_POST_Force","ACT_GET_Single","TRN_GET_List","ACT_GET_List"]},{"id":"TRA_fffbce16019643a5a634cf68383b274a","name":"pay_link_hpp","permissions":["BAT_GET_Single","APP_GET_List","TRN_POST_Incremental","LNK_PATCH_Edit","ACC_GET_List","TRN_POST_Reauthorize","LNK_POST_Create","ACC_GET_Single_Platform","GET_Single","LNK_GET_List","INS_POST_Query","TRN_POST_Capture_Multiple","TRN_POST_Authorize","TRN_POST_Split","VER_POST_Verify","ACC_GET_Single","TRN_POST_Refund","TRN_POST_Adjust","TRN_GET_Single","AUT_POST_Results","APP_POST_Search_PFCValidate","TRN_POST_Hold","TRN_POST_Initiate","TRN_POST_Refund_Standalone","AUT_GET_List","LNK_GET_Single","AUT_GET_Single","TRN_POST_Release","ACT_POST_Auto_Action","APP_GET_Single","LNK_POST_Expire","AUT_POST_Initiate","AUT_POST_Check_Availability","DEV_POST_Sync","ACT_POST_Multiple","CCS_POST_DCC","PFC_GET_List","BAT_POST_Close","TRN_POST_Confirm","TRN_POST_Reverse","PFC_GET_Single","TRN_POST_Capture","TRN_POST_Force","ACT_GET_Single","TRN_GET_List","ACT_GET_List"]},{"id":"TRA_2f92c641eb7f43449541a038baea9154","name":"dcc_rate","permissions":["TRN_GET_Platform_References","APP_GET_List","TRN_POST_Incremental","LNK_PATCH_Edit","ACT_GET_Single_Logs","APP_PATCH_Edit","APP_POST_Create","ACC_GET_List","LNK_POST_Create","LNK_GET_List","TRN_POST_Capture_Multiple","TRN_POST_Split","ACC_GET_Single","DEV_GET_Single","APP_POST_Search_PFCValidate","AUT_POST_Results","TRN_POST_Hold","TRN_POST_Refund_Standalone","AUT_GET_List","AUT_GET_Single","ACT_POST_Auto_Action","DEV_GET_List","AUT_POST_Initiate","LNK_POST_Expire","DEV_POST_Sync","ACT_POST_Multiple","BIN_GET_Details","CCS_POST_DCC","INS_GET_List","BAT_POST_Close","PFC_GET_Single","TRN_POST_Capture","DEV_POST_Create","BAT_GET_Single","CCS_GET_Bin_Ranges","INS_GET_Single","TRN_POST_Reauthorize","ACC_GET_Single_Platform","GET_Single","INS_POST_Query","TRN_POST_Authorize","VER_POST_Verify","ACC_PATCH_Edit","TRN_POST_Adjust","TRN_POST_Refund","TRN_GET_Single","TRN_POST_Initiate","APP_GET_Single_Key","LNK_GET_Single","APP_GET_Single","TRN_POST_Release","AUT_POST_Check_Availability","PFC_GET_List","TRN_POST_Reverse","TRN_POST_Confirm","TRN_POST_Force","ACT_GET_Single","TRN_GET_List","ACT_GET_List"]},{"id":"TRA_e50028826456453db3d127145655de12","name":"paylink","permissions":["LNK_POST_Expire","LNK_POST_Create","LNK_GET_List","LNK_GET_Single","LNK_PATCH_Edit","ACT_POST_Auto_Action"]},{"id":"TRA_f6308c94595443459aff51a40acc0a2e","name":"90916923","permissions":["BAT_GET_Single","TRN_GET_Platform_References","APP_GET_List","TRN_POST_Incremental","ACC_GET_List","ACC_GET_Single_Platform","TRN_POST_Reauthorize","GET_Single","INS_POST_Query","TRN_POST_Capture_Multiple","TRN_POST_Authorize","TRN_POST_Split","VER_POST_Verify","ACC_GET_Single","TRN_POST_Refund","TRN_POST_Adjust","DEV_GET_Single","TRN_GET_Single","AUT_POST_Results","APP_POST_Search_PFCValidate","TRN_POST_Hold","TRN_POST_Initiate","TRN_POST_Refund_Standalone","AUT_GET_List","AUT_GET_Single","TRN_POST_Release","APP_GET_Single","ACT_POST_Auto_Action","DEV_GET_List","AUT_POST_Initiate","DEV_POST_Sync","AUT_POST_Check_Availability","ACT_POST_Multiple","CCS_POST_DCC","PFC_GET_List","BAT_POST_Close","TRN_POST_Confirm","TRN_POST_Reverse","PFC_GET_Single","TRN_POST_Capture","TRN_POST_Force","ACT_GET_Single","DEV_POST_Create","TRN_GET_List","ACT_GET_List"]},{"id":"TRA_ee3d0421f9d548398c15fd2bb99b758d","name":"MitC","permissions":["BAT_GET_Single","TRN_GET_Platform_References","APP_GET_List","TRN_POST_Incremental","ACC_GET_List","ACC_GET_Single_Platform","TRN_POST_Reauthorize","GET_Single","INS_POST_Query","TRN_POST_Capture_Multiple","TRN_POST_Split","TRN_POST_Authorize","VER_POST_Verify","ACC_GET_Single","TRN_POST_Adjust","TRN_POST_Refund","DEV_GET_Single","TRN_GET_Single","AUT_POST_Results","APP_POST_Search_PFCValidate","TRN_POST_Hold","TRN_POST_Initiate","TRN_POST_Refund_Standalone","AUT_GET_List","AUT_GET_Single","ACT_POST_Auto_Action","TRN_POST_Release","APP_GET_Single","DEV_GET_List","AUT_POST_Initiate","DEV_POST_Sync","AUT_POST_Check_Availability","ACT_POST_Multiple","CCS_POST_DCC","PFC_GET_List","BAT_POST_Close","TRN_POST_Reverse","TRN_POST_Confirm","PFC_GET_Single","TRN_POST_Capture","ACT_GET_Single","TRN_POST_Force","DEV_POST_Create","TRN_GET_List","ACT_GET_List"]},{"id":"TRA_bed12bb347764af2a6e90707e43abe80","name":"90916398","permissions":["BAT_GET_Single","TRN_GET_Platform_References","APP_GET_List","TRN_POST_Incremental","ACC_GET_List","TRN_POST_Reauthorize","ACC_GET_Single_Platform","GET_Single","INS_POST_Query","TRN_POST_Capture_Multiple","TRN_POST_Split","TRN_POST_Authorize","VER_POST_Verify","ACC_GET_Single","TRN_POST_Refund","TRN_POST_Adjust","DEV_GET_Single","TRN_GET_Single","APP_POST_Search_PFCValidate","AUT_POST_Results","TRN_POST_Hold","TRN_POST_Initiate","TRN_POST_Refund_Standalone","AUT_GET_List","AUT_GET_Single","APP_GET_Single","ACT_POST_Auto_Action","TRN_POST_Release","DEV_GET_List","AUT_POST_Initiate","AUT_POST_Check_Availability","DEV_POST_Sync","ACT_POST_Multiple","CCS_POST_DCC","PFC_GET_List","BAT_POST_Close","TRN_POST_Reverse","TRN_POST_Confirm","TRN_POST_Capture","PFC_GET_Single","ACT_GET_Single","TRN_POST_Force","TRN_GET_List","DEV_POST_Create","ACT_GET_List"]},{"id":"TRA_2814074473414976871075ae18e44f62","name":"OpenBanking_VT","permissions":["BAT_GET_Single","TRN_GET_Platform_References","APP_GET_List","TRN_POST_Incremental","ACT_GET_Single_Logs","APP_PATCH_Edit","ACC_GET_List","APP_POST_Create","TRN_POST_Reauthorize","ACC_GET_Single_Platform","GET_Single","INS_POST_Query","TRN_POST_Capture_Multiple","TRN_POST_Split","TRN_POST_Authorize","VER_POST_Verify","ACC_GET_Single","ACC_PATCH_Edit","TRN_POST_Refund","TRN_POST_Adjust","TRN_GET_Single","APP_POST_Search_PFCValidate","AUT_POST_Results","TRN_POST_Hold","TRN_POST_Initiate","TRN_POST_Refund_Standalone","AUT_GET_List","APP_GET_Single_Key","AUT_GET_Single","ACT_POST_Auto_Action","TRN_POST_Release","APP_GET_Single","AUT_POST_Initiate","AUT_POST_Check_Availability","DEV_POST_Sync","ACT_POST_Multiple","CCS_POST_DCC","PFC_GET_List","BAT_POST_Close","TRN_POST_Confirm","TRN_POST_Reverse","PFC_GET_Single","TRN_POST_Capture","ACT_GET_Single","TRN_POST_Force","TRN_GET_List","ACT_GET_List"]},{"id":"TRA_baa3d4f50fda4d7c9341815c79576f27","name":"dcc","permissions":["TRN_GET_Platform_References","APP_GET_List","TRN_POST_Incremental","LNK_PATCH_Edit","ACT_GET_Single_Logs","APP_PATCH_Edit","ACC_GET_List","APP_POST_Create","LNK_POST_Create","LNK_GET_List","TRN_POST_Capture_Multiple","TRN_POST_Split","ACC_GET_Single","DEV_GET_Single","AUT_POST_Results","APP_POST_Search_PFCValidate","TRN_POST_Hold","TRN_POST_Refund_Standalone","AUT_GET_List","AUT_GET_Single","ACT_POST_Auto_Action","DEV_GET_List","LNK_POST_Expire","AUT_POST_Initiate","DEV_POST_Sync","ACT_POST_Multiple","BIN_GET_Details","CCS_POST_DCC","BAT_POST_Close","INS_GET_List","TRN_POST_Capture","PFC_GET_Single","DEV_POST_Create","BAT_GET_Single","INS_GET_Single","CCS_GET_Bin_Ranges","TRN_POST_Reauthorize","ACC_GET_Single_Platform","GET_Single","INS_POST_Query","TRN_POST_Authorize","VER_POST_Verify","ACC_PATCH_Edit","TRN_POST_Refund","TRN_POST_Adjust","TRN_GET_Single","TRN_POST_Initiate","APP_GET_Single_Key","LNK_GET_Single","TRN_POST_Release","APP_GET_Single","AUT_POST_Check_Availability","PFC_GET_List","TRN_POST_Reverse","TRN_POST_Confirm","ACT_GET_Single","TRN_POST_Force","TRN_GET_List","ACT_GET_List"]},{"id":"TKA_b3a46f0f351f43cfad20acf5c32fea50","name":"tokenization","permissions":["PMT_POST_Create_Single","PYR_GET_Single","APP_GET_List","PMT_POST_Detokenize","PMT_POST_Search","ACT_GET_Single_Logs","APP_PATCH_Edit","ACC_GET_List","APP_POST_Create","ACC_GET_Single_Platform","GET_Single","PYR_GET_List","ACC_GET_Single","APP_POST_Search_PFCValidate","APP_GET_Single_Key","ACT_POST_Auto_Action","APP_GET_Single","PMT_GET_List","PMT_POST_Create","ACT_POST_Multiple","PMT_Delete","PFC_GET_List","PMT_GET_Single","PMT_PATCH_Edit","PYR_POST_Create","PFC_GET_Single","ACT_GET_Single","PYR_POST_Edit","ACT_GET_List"]},{"id":"DIA_d4f75884b1e54ae4a5e904155f629f26","name":"dispute_management","permissions":["GET_Single","DIS_POST_Challenge","ACT_POST_Multiple","ACC_GET_Single","DIS_POST_Accept","DIS_GET_Lists","ACT_GET_Single","ACT_GET_List","DIS_GET_Single","ACC_GET_List"]},{"id":"DAA_fabf29a777724d83998f6cc4747b7d9a","name":"settlement_reporting","permissions":["APP_GET_List","ACT_GET_Single_Logs","APP_PATCH_Edit","TRN_GET_List_Funded","ACC_GET_List","APP_POST_Create","ACC_GET_Single_Platform","GET_Single","DEP_GET_List","ACC_GET_Single","APP_POST_Search_PFCValidate","RPT_GET_List","DIS_GET_List_Funded","APP_GET_Single_Key","DIS_GET_Single_Funded","FND_GET_List","ACT_POST_Auto_Action","APP_GET_Single","ACT_POST_Multiple","TRN_GET_Single_Funded","PFC_GET_List","RPT_GET_Monthly_Fees_List","TRN_GET_List_Funded_Fees","PFC_GET_Single","ACT_GET_Single","DEP_GET_Single","ACT_GET_List"]},{"id":"MMA_0c4672f85d13450ba5655df2ffa30cbc","name":"my_merchants","permissions":["APP_GET_List","ACT_GET_Single_Logs","ACC_GET_List","MER_POST_Create","MER_ACT_GET_Single_Logs","MER_HLD","ACC_GET_Single","MER_TRN","MER_PFC","MER_LNK","ACT_POST_Auto_Action","MER_TRF","MER_ACT_POST_Multiple","ACT_POST_Multiple","MER_AUT","MER_GET_List","MER_GET_Single","MER_ACC_POST_Create","PFC_GET_Single","MER_DOC","MER_ACT","MER_CCS","MER_TRN_GET_Platform_References","MER_BIN","ACC_GET_Single_Platform","MER_PMT_POST_Detokenize","MER_VER","MER_APP","GET_Single","MER_RAS","MER_ACC_PATCH_Edit","MER_APP_GET_Single_Key","MER_FND","MER_REL","ADD_GET_List","MER_PMT","MER_BAT","MER_DEV","APP_GET_Single_Key","MER_INS","MER_ACC_GET_Single_Platform","APP_GET_Single","MER_ACC","MER_TRN_POST_Force","PFC_GET_List","MER_TRN_POST_Refund_Standalone","PFC_PATCH_Edit","ACT_GET_Single","MER_PATCH_Edit","ACT_GET_List"]},{"id":"RAA_972cdb3eea37429786ae3afc0181d457","name":"EOS_RiskAssessment","permissions":["APP_POST_Search_PFCValidate","GET_Single","ACC_GET_Single","ACT_POST_Auto_Action","RAS_POST_Create","ACC_GET_List"]},{"id":"RAA_345a9023c0824a4893ba44715af29337","name":"risk_assessment1","permissions":["GET_Single","APP_POST_Search_PFCValidate","PFC_GET_List","ACC_GET_Single","PFC_GET_Single","RAS_POST_Create","ACC_GET_List"]}]
+                },
+                "app_id" : "3YcQUDI9IrdATLL2G6i6PqWdzXegNKUc",
+                "app_name" : "rotowash",
+                "time_created" : "2025-03-18T11:58:20.730Z",
+                "seconds_to_expire" : 86399,
+                "email" : "tobie@connecting-dots.uk"
+            }
+        
+[2025-03-18 11:58:20.989063] [info] Response END
+[2025-03-18 11:58:20.989078] [info] Request/Response END
+[2025-03-18 11:58:20.989090] [info] =============================================
+[2025-03-18 11:58:20.992432] [info] Request/Response START
+[2025-03-18 11:58:20.992481] [info] Request START
+[2025-03-18 11:58:20.992491] [info] Request verb: POST
+[2025-03-18 11:58:20.992499] [info] Request endpoint: https://apis.sandbox.globalpay.com/ucp/transactions
+[2025-03-18 11:58:20.992506] [info] Request headers: 
+    0: 'x-gp-platform: wordpress;version=6.7.1;woocommerce;version=9.7.1'
+    1: 'x-gp-extension: globalpayments-woocommerce;version=1.12.1'
+    2: 'X-GP-Version: 2021-03-22'
+    3: 'Accept: application/json'
+    4: 'Accept-Encoding: gzip'
+    5: 'x-gp-sdk: php;version=8.0.1'
+    6: 'Content-Type: application/json'
+    7: 'Content-Length: 310'
+    8: 'Authorization: Bearer OdpDHAAZpLGvA9QlnXZGGmuMoZir'
+[2025-03-18 11:58:20.992537] [info] Request body: {"account_name":"Rotowas","channel":"CNP","country":"GB","type":"SALE","capture_mode":"AUTO","amount":"188880","currency":"GBP","reference":"cb1a72f0-b8a7-4302-ae4b-7e5926b55535","order":{"reference":"10177"},"payment_method":{"id":"PMT_433b7706-b0f8-422d-8b31-8eee33a5ac5a","entry_mode":"ECOM","name":"Test"}}
+[2025-03-18 11:58:20.992543] [info] REQUEST END
+[2025-03-18 11:58:21.149426] [info] Response START
+[2025-03-18 11:58:21.149523] [info] Status code: 403
+[2025-03-18 11:58:21.149559] [info] Response body: 
+            {
+               "error_code":"ACTION_NOT_AUTHORIZED",
+               "detailed_error_code":"40003",
+               "detailed_error_description":"Access token and merchant info do not match"
+            }
+            
+[2025-03-18 11:58:21.149574] [info] Response END
+[2025-03-18 11:58:21.149588] [info] Request/Response END
+[2025-03-18 11:58:21.149600] [info] =============================================
+[2025-03-18 11:58:21.151453] [info] Exception START
+[2025-03-18 11:58:21.151550] [info] Response headers: 
+    0: 'HTTP/1.1 403 Forbidden
+    Date: Tue, 18 Mar 2025 11:58:21 GMT
+    Content-Type: application/json
+    Transfer-Encoding: chunked
+    Connection: keep-alive
+    Accept: application/json
+    X-GP-Version: 2021-03-22
+    X-GP-Idempotency: 
+    x_global_transaction_id: rrt-1ec6f98e-5191-491f-a93c-149030fbfb8423289
+    x_global_transaction_id_source: gp-apigee
+    Cache-Control: no-cache, no-store, must-revalidate
+    X-Content-Type-Options: nosniff
+    Access-Control-Allow-Origin: 
+    Access-Control-Allow-Headers: origin, apikey, apienv, authorization, Authorization, x-requested-with, accept, content-type, username, x-gp-version,x-gp-library,X-GP-Idempotency,x-gp-idempotency,X-GP-IDEMPOTENCY
+    Access-Control-Max-Age: 3628800
+    Access-Control-Allow-Methods: GET, PUT, POST, DELETE, PATCH, OPTIONS
+    Access-Control-Allow-Credentials: true
+    Pragma: no-cache
+    Content-Encoding: gzip
+    Strict-Transport-Security: max-age=31536000; includeSubDomains
+    
+    '
+[2025-03-18 11:58:21.151591] [info] Error occurred while communicating with the gateway
+[2025-03-18 11:58:21.151604] [info] Exception type: GlobalPayments\Api\Entities\Exceptions\GatewayException
+[2025-03-18 11:58:21.151616] [info] Exception message: Status Code: ACTION_NOT_AUTHORIZED - Access token and merchant info do not match
+[2025-03-18 11:58:21.151624] [info] Exception END
+[2025-03-18 11:58:21.151633] [info] =============================================
+[2025-03-18 12:00:17.067321] [info] Request/Response START
+[2025-03-18 12:00:17.067848] [info] Request START
+[2025-03-18 12:00:17.067888] [info] Request verb: POST
+[2025-03-18 12:00:17.067902] [info] Request endpoint: https://apis.sandbox.globalpay.com/ucp/accesstoken
+[2025-03-18 12:00:17.067915] [info] Request headers: 
+    0: 'x-gp-platform: wordpress;version=6.7.1;woocommerce;version=9.7.1'
+    1: 'x-gp-extension: globalpayments-woocommerce;version=1.12.1'
+    2: 'X-GP-Version: 2021-03-22'
+    3: 'Accept: application/json'
+    4: 'Accept-Encoding: gzip'
+    5: 'x-gp-sdk: php;version=8.0.1'
+    6: 'Content-Type: application/json'
+    7: 'Content-Length: 296'
+[2025-03-18 12:00:17.068094] [info] Request body: {"app_id":"Bbxfi9G3DLWikIHUJYcIQ2BsjNFCWR45","nonce":"2025-03-18T12:00:17+00:00","secret":"a3a8f145b3998c0965b0549b843a5ed39228e446f43f337612996583320f6adc5e4ea94887b2b11355c1dfb1e4316788353a44fe147eb6ae2fd1bbf00ebbcfd9","grant_type":"client_credentials","permissions":["PMT_POST_Create_Single"]}
+[2025-03-18 12:00:17.068109] [info] REQUEST END
+[2025-03-18 12:00:17.626192] [info] Response START
+[2025-03-18 12:00:17.626266] [info] Status code: 200
+[2025-03-18 12:00:17.626358] [info] Response body: 
+            {
+                "token" : "qf0aplrXYwyGgKLnArowBZpp5Mng",
+                "type" : "Bearer",
+                "scope" : {
+                "merchant_id":"MER_7e3e2c7df34f42819b3edee31022ee3f",
+                "merchant_name":"Sandbox_merchant_3",
+                "accounts":[{"id":"TKA_b3a46f0f351f43cfad20acf5c32fea50","name":"tokenization","permissions":["PMT_POST_Create_Single"]}]
+                },
+                "app_id" : "Bbxfi9G3DLWikIHUJYcIQ2BsjNFCWR45",
+                "app_name" : "rotowash2",
+                "time_created" : "2025-03-18T12:00:17.376Z",
+                "seconds_to_expire" : 86399,
+                "email" : "sudhanshu.wdev@gmail.com"
+            }
+        
+[2025-03-18 12:00:17.626374] [info] Response END
+[2025-03-18 12:00:17.626388] [info] Request/Response END
+[2025-03-18 12:00:17.626400] [info] =============================================
+[2025-03-18 12:00:20.689275] [info] Request/Response START
+[2025-03-18 12:00:20.693455] [info] Request START
+[2025-03-18 12:00:20.693504] [info] Request verb: POST
+[2025-03-18 12:00:20.693512] [info] Request endpoint: https://apis.sandbox.globalpay.com/ucp/accesstoken
+[2025-03-18 12:00:20.693521] [info] Request headers: 
+    0: 'x-gp-platform: wordpress;version=6.7.1;woocommerce;version=9.7.1'
+    1: 'x-gp-extension: globalpayments-woocommerce;version=1.12.1'
+    2: 'X-GP-Version: 2021-03-22'
+    3: 'Accept: application/json'
+    4: 'Accept-Encoding: gzip'
+    5: 'x-gp-sdk: php;version=8.0.1'
+    6: 'Content-Type: application/json'
+    7: 'Content-Length: 296'
+[2025-03-18 12:00:20.693572] [info] Request body: {"app_id":"Bbxfi9G3DLWikIHUJYcIQ2BsjNFCWR45","nonce":"2025-03-18T12:00:20+00:00","secret":"802122978aeb3853d7fc4d698f49b61b25b03708689423190903db58ee591e357543b3a8c7a569f5daf04e62a91d4e35fb896133f77b794687d41f5d09c01525","grant_type":"client_credentials","permissions":["PMT_POST_Create_Single"]}
+[2025-03-18 12:00:20.693581] [info] REQUEST END
+[2025-03-18 12:00:21.046375] [info] Response START
+[2025-03-18 12:00:21.046443] [info] Status code: 200
+[2025-03-18 12:00:21.046487] [info] Response body: 
+            {
+                "token" : "rwImmlRTIwdfblINR6rYKU5FFsuJ",
+                "type" : "Bearer",
+                "scope" : {
+                "merchant_id":"MER_7e3e2c7df34f42819b3edee31022ee3f",
+                "merchant_name":"Sandbox_merchant_3",
+                "accounts":[{"id":"TKA_b3a46f0f351f43cfad20acf5c32fea50","name":"tokenization","permissions":["PMT_POST_Create_Single"]}]
+                },
+                "app_id" : "Bbxfi9G3DLWikIHUJYcIQ2BsjNFCWR45",
+                "app_name" : "rotowash2",
+                "time_created" : "2025-03-18T12:00:20.817Z",
+                "seconds_to_expire" : 86399,
+                "email" : "sudhanshu.wdev@gmail.com"
+            }
+        
+[2025-03-18 12:00:21.046500] [info] Response END
+[2025-03-18 12:00:21.046514] [info] Request/Response END
+[2025-03-18 12:00:21.046525] [info] =============================================
+[2025-03-18 12:01:07.002190] [info] Request/Response START
+[2025-03-18 12:01:07.002329] [info] Request START
+[2025-03-18 12:01:07.002346] [info] Request verb: POST
+[2025-03-18 12:01:07.002358] [info] Request endpoint: https://apis.sandbox.globalpay.com/ucp/accesstoken
+[2025-03-18 12:01:07.002371] [info] Request headers: 
+    0: 'x-gp-platform: wordpress;version=6.7.1;woocommerce;version=9.7.1'
+    1: 'x-gp-extension: globalpayments-woocommerce;version=1.12.1'
+    2: 'X-GP-Version: 2021-03-22'
+    3: 'Accept: application/json'
+    4: 'Accept-Encoding: gzip'
+    5: 'x-gp-sdk: php;version=8.0.1'
+    6: 'Content-Type: application/json'
+    7: 'Content-Length: 255'
+[2025-03-18 12:01:07.002551] [info] Request body: {"app_id":"Bbxfi9G3DLWikIHUJYcIQ2BsjNFCWR45","nonce":"2025-03-18T12:01:07+00:00","secret":"84dd1773727e8fcb405bd90e9eeafb48ef81b4fec2379e45d8c30dea34c14f8edc84778c3389ae4c36a9e5e85d1904f7d46edef7668f850e44f42ed83fcff480","grant_type":"client_credentials"}
+[2025-03-18 12:01:07.002567] [info] REQUEST END
+[2025-03-18 12:01:07.353703] [info] Response START
+[2025-03-18 12:01:07.354499] [info] Status code: 200
+[2025-03-18 12:01:07.354681] [info] Response body: 
+            {
+                "token" : "5gWcSVih8LpHpRfLqytwlPydQgRH",
+                "type" : "Bearer",
+                "scope" : {
+                "merchant_id":"MER_7e3e2c7df34f42819b3edee31022ee3f",
+                "merchant_name":"Sandbox_merchant_3",
+                "accounts":[{"id":"TRA_e50028826456453db3d127145655de12","name":"paylink","permissions":["LNK_POST_Expire","LNK_POST_Create","LNK_GET_List","LNK_GET_Single","LNK_PATCH_Edit","ACT_POST_Auto_Action"]},{"id":"TRA_bed12bb347764af2a6e90707e43abe80","name":"90916398","permissions":["BAT_GET_Single","TRN_GET_Platform_References","APP_GET_List","TRN_POST_Incremental","ACC_GET_List","TRN_POST_Reauthorize","ACC_GET_Single_Platform","GET_Single","INS_POST_Query","TRN_POST_Capture_Multiple","TRN_POST_Split","TRN_POST_Authorize","VER_POST_Verify","ACC_GET_Single","TRN_POST_Refund","TRN_POST_Adjust","DEV_GET_Single","TRN_GET_Single","APP_POST_Search_PFCValidate","AUT_POST_Results","TRN_POST_Hold","TRN_POST_Initiate","TRN_POST_Refund_Standalone","AUT_GET_List","AUT_GET_Single","APP_GET_Single","ACT_POST_Auto_Action","TRN_POST_Release","DEV_GET_List","AUT_POST_Initiate","AUT_POST_Check_Availability","DEV_POST_Sync","ACT_POST_Multiple","CCS_POST_DCC","PFC_GET_List","BAT_POST_Close","TRN_POST_Reverse","TRN_POST_Confirm","TRN_POST_Capture","PFC_GET_Single","ACT_GET_Single","TRN_POST_Force","TRN_GET_List","DEV_POST_Create","ACT_GET_List"]},{"id":"TRA_baa3d4f50fda4d7c9341815c79576f27","name":"dcc","permissions":["TRN_GET_Platform_References","APP_GET_List","TRN_POST_Incremental","LNK_PATCH_Edit","ACT_GET_Single_Logs","APP_PATCH_Edit","ACC_GET_List","APP_POST_Create","LNK_POST_Create","LNK_GET_List","TRN_POST_Capture_Multiple","TRN_POST_Split","ACC_GET_Single","DEV_GET_Single","AUT_POST_Results","APP_POST_Search_PFCValidate","TRN_POST_Hold","TRN_POST_Refund_Standalone","AUT_GET_List","AUT_GET_Single","ACT_POST_Auto_Action","DEV_GET_List","LNK_POST_Expire","AUT_POST_Initiate","DEV_POST_Sync","ACT_POST_Multiple","BIN_GET_Details","CCS_POST_DCC","BAT_POST_Close","INS_GET_List","TRN_POST_Capture","PFC_GET_Single","DEV_POST_Create","BAT_GET_Single","INS_GET_Single","CCS_GET_Bin_Ranges","TRN_POST_Reauthorize","ACC_GET_Single_Platform","GET_Single","INS_POST_Query","TRN_POST_Authorize","VER_POST_Verify","ACC_PATCH_Edit","TRN_POST_Refund","TRN_POST_Adjust","TRN_GET_Single","TRN_POST_Initiate","APP_GET_Single_Key","LNK_GET_Single","TRN_POST_Release","APP_GET_Single","AUT_POST_Check_Availability","PFC_GET_List","TRN_POST_Reverse","TRN_POST_Confirm","ACT_GET_Single","TRN_POST_Force","TRN_GET_List","ACT_GET_List"]},{"id":"TRA_2f92c641eb7f43449541a038baea9154","name":"dcc_rate","permissions":["TRN_GET_Platform_References","APP_GET_List","TRN_POST_Incremental","LNK_PATCH_Edit","ACT_GET_Single_Logs","APP_PATCH_Edit","APP_POST_Create","ACC_GET_List","LNK_POST_Create","LNK_GET_List","TRN_POST_Capture_Multiple","TRN_POST_Split","ACC_GET_Single","DEV_GET_Single","APP_POST_Search_PFCValidate","AUT_POST_Results","TRN_POST_Hold","TRN_POST_Refund_Standalone","AUT_GET_List","AUT_GET_Single","ACT_POST_Auto_Action","DEV_GET_List","AUT_POST_Initiate","LNK_POST_Expire","DEV_POST_Sync","ACT_POST_Multiple","BIN_GET_Details","CCS_POST_DCC","INS_GET_List","BAT_POST_Close","PFC_GET_Single","TRN_POST_Capture","DEV_POST_Create","BAT_GET_Single","CCS_GET_Bin_Ranges","INS_GET_Single","TRN_POST_Reauthorize","ACC_GET_Single_Platform","GET_Single","INS_POST_Query","TRN_POST_Authorize","VER_POST_Verify","ACC_PATCH_Edit","TRN_POST_Adjust","TRN_POST_Refund","TRN_GET_Single","TRN_POST_Initiate","APP_GET_Single_Key","LNK_GET_Single","APP_GET_Single","TRN_POST_Release","AUT_POST_Check_Availability","PFC_GET_List","TRN_POST_Reverse","TRN_POST_Confirm","TRN_POST_Force","ACT_GET_Single","TRN_GET_List","ACT_GET_List"]},{"id":"TRA_ee3d0421f9d548398c15fd2bb99b758d","name":"MitC","permissions":["BAT_GET_Single","TRN_GET_Platform_References","APP_GET_List","TRN_POST_Incremental","ACC_GET_List","ACC_GET_Single_Platform","TRN_POST_Reauthorize","GET_Single","INS_POST_Query","TRN_POST_Capture_Multiple","TRN_POST_Split","TRN_POST_Authorize","VER_POST_Verify","ACC_GET_Single","TRN_POST_Adjust","TRN_POST_Refund","DEV_GET_Single","TRN_GET_Single","AUT_POST_Results","APP_POST_Search_PFCValidate","TRN_POST_Hold","TRN_POST_Initiate","TRN_POST_Refund_Standalone","AUT_GET_List","AUT_GET_Single","ACT_POST_Auto_Action","TRN_POST_Release","APP_GET_Single","DEV_GET_List","AUT_POST_Initiate","DEV_POST_Sync","AUT_POST_Check_Availability","ACT_POST_Multiple","CCS_POST_DCC","PFC_GET_List","BAT_POST_Close","TRN_POST_Reverse","TRN_POST_Confirm","PFC_GET_Single","TRN_POST_Capture","ACT_GET_Single","TRN_POST_Force","DEV_POST_Create","TRN_GET_List","ACT_GET_List"]},{"id":"TRA_fffbce16019643a5a634cf68383b274a","name":"pay_link_hpp","permissions":["BAT_GET_Single","APP_GET_List","TRN_POST_Incremental","LNK_PATCH_Edit","ACC_GET_List","TRN_POST_Reauthorize","LNK_POST_Create","ACC_GET_Single_Platform","GET_Single","LNK_GET_List","INS_POST_Query","TRN_POST_Capture_Multiple","TRN_POST_Authorize","TRN_POST_Split","VER_POST_Verify","ACC_GET_Single","TRN_POST_Refund","TRN_POST_Adjust","TRN_GET_Single","AUT_POST_Results","APP_POST_Search_PFCValidate","TRN_POST_Hold","TRN_POST_Initiate","TRN_POST_Refund_Standalone","AUT_GET_List","LNK_GET_Single","AUT_GET_Single","TRN_POST_Release","ACT_POST_Auto_Action","APP_GET_Single","LNK_POST_Expire","AUT_POST_Initiate","AUT_POST_Check_Availability","DEV_POST_Sync","ACT_POST_Multiple","CCS_POST_DCC","PFC_GET_List","BAT_POST_Close","TRN_POST_Confirm","TRN_POST_Reverse","PFC_GET_Single","TRN_POST_Capture","TRN_POST_Force","ACT_GET_Single","TRN_GET_List","ACT_GET_List"]},{"id":"TRA_c9967ad7d8ec4b46b6dd44a61cde9a91","name":"transaction_processing","permissions":["TRN_GET_Platform_References","APP_GET_List","TRN_POST_Incremental","LNK_PATCH_Edit","ACT_GET_Single_Logs","ACC_GET_List","LNK_POST_Create","LNK_GET_List","TRN_POST_Capture_Multiple","TRN_POST_Split","ACC_GET_Single","DEV_GET_Single","AUT_POST_Results","APP_POST_Search_PFCValidate","TRN_POST_Hold","TRN_POST_Refund_Standalone","ACT_POST_Auto_Action","DEV_GET_List","AUT_POST_Initiate","LNK_POST_Expire","DEV_POST_Sync","ACT_POST_Multiple","CCS_POST_DCC","BIN_GET_Details","BAT_POST_Close","INS_GET_List","TRN_POST_Capture","PFC_GET_Single","DEV_POST_Create","BAT_GET_Single","INS_GET_Single","ACC_GET_Single_Platform","TRN_POST_Reauthorize","GET_Single","INS_POST_Query","TRN_POST_Authorize","VER_POST_Verify","TRN_POST_Refund","TRN_POST_Adjust","TRN_GET_Single","TRN_POST_Initiate","LNK_GET_Single","APP_GET_Single","TRN_POST_Release","AUT_POST_Check_Availability","PFC_GET_List","TRN_POST_Confirm","TRN_POST_Reverse","TRN_POST_Force","ACT_GET_Single","TRN_GET_List","ACT_GET_List"]},{"id":"TRA_e30e4de8bb3e44dda8df87c74868587c","name":"dcc_p","permissions":["TRN_GET_Platform_References","APP_GET_List","TRN_POST_Incremental","LNK_PATCH_Edit","ACT_GET_Single_Logs","APP_PATCH_Edit","ACC_GET_List","APP_POST_Create","LNK_POST_Create","LNK_GET_List","TRN_POST_Capture_Multiple","TRN_POST_Split","ACC_GET_Single","DEV_GET_Single","APP_POST_Search_PFCValidate","AUT_POST_Results","TRN_POST_Hold","TRN_POST_Refund_Standalone","AUT_GET_List","AUT_GET_Single","ACT_POST_Auto_Action","DEV_GET_List","LNK_POST_Expire","AUT_POST_Initiate","DEV_POST_Sync","ACT_POST_Multiple","CCS_POST_DCC","BIN_GET_Details","BAT_POST_Close","INS_GET_List","PFC_GET_Single","TRN_POST_Capture","DEV_POST_Create","BAT_GET_Single","INS_GET_Single","CCS_GET_Bin_Ranges","ACC_GET_Single_Platform","TRN_POST_Reauthorize","GET_Single","INS_POST_Query","TRN_POST_Authorize","VER_POST_Verify","ACC_PATCH_Edit","TRN_POST_Refund","TRN_POST_Adjust","TRN_GET_Single","TRN_POST_Initiate","APP_GET_Single_Key","LNK_GET_Single","TRN_POST_Release","APP_GET_Single","AUT_POST_Check_Availability","PFC_GET_List","TRN_POST_Confirm","TRN_POST_Reverse","TRN_POST_Force","ACT_GET_Single","TRN_GET_List","ACT_GET_List"]},{"id":"TRA_f6308c94595443459aff51a40acc0a2e","name":"90916923","permissions":["BAT_GET_Single","TRN_GET_Platform_References","APP_GET_List","TRN_POST_Incremental","ACC_GET_List","ACC_GET_Single_Platform","TRN_POST_Reauthorize","GET_Single","INS_POST_Query","TRN_POST_Capture_Multiple","TRN_POST_Authorize","TRN_POST_Split","VER_POST_Verify","ACC_GET_Single","TRN_POST_Refund","TRN_POST_Adjust","DEV_GET_Single","TRN_GET_Single","AUT_POST_Results","APP_POST_Search_PFCValidate","TRN_POST_Hold","TRN_POST_Initiate","TRN_POST_Refund_Standalone","AUT_GET_List","AUT_GET_Single","TRN_POST_Release","APP_GET_Single","ACT_POST_Auto_Action","DEV_GET_List","AUT_POST_Initiate","DEV_POST_Sync","AUT_POST_Check_Availability","ACT_POST_Multiple","CCS_POST_DCC","PFC_GET_List","BAT_POST_Close","TRN_POST_Confirm","TRN_POST_Reverse","PFC_GET_Single","TRN_POST_Capture","TRN_POST_Force","ACT_GET_Single","DEV_POST_Create","TRN_GET_List","ACT_GET_List"]},{"id":"TRA_2814074473414976871075ae18e44f62","name":"OpenBanking_VT","permissions":["BAT_GET_Single","TRN_GET_Platform_References","APP_GET_List","TRN_POST_Incremental","ACT_GET_Single_Logs","APP_PATCH_Edit","ACC_GET_List","APP_POST_Create","TRN_POST_Reauthorize","ACC_GET_Single_Platform","GET_Single","INS_POST_Query","TRN_POST_Capture_Multiple","TRN_POST_Split","TRN_POST_Authorize","VER_POST_Verify","ACC_GET_Single","ACC_PATCH_Edit","TRN_POST_Refund","TRN_POST_Adjust","TRN_GET_Single","APP_POST_Search_PFCValidate","AUT_POST_Results","TRN_POST_Hold","TRN_POST_Initiate","TRN_POST_Refund_Standalone","AUT_GET_List","APP_GET_Single_Key","AUT_GET_Single","ACT_POST_Auto_Action","TRN_POST_Release","APP_GET_Single","AUT_POST_Initiate","AUT_POST_Check_Availability","DEV_POST_Sync","ACT_POST_Multiple","CCS_POST_DCC","PFC_GET_List","BAT_POST_Close","TRN_POST_Confirm","TRN_POST_Reverse","PFC_GET_Single","TRN_POST_Capture","ACT_GET_Single","TRN_POST_Force","TRN_GET_List","ACT_GET_List"]},{"id":"TRA_3d0862c94f474069aed409a56f42c5cf","name":"dcc_cp","permissions":["BAT_GET_Single","TRN_GET_Platform_References","APP_GET_List","TRN_POST_Incremental","ACC_GET_List","TRN_POST_Reauthorize","ACC_GET_Single_Platform","GET_Single","INS_POST_Query","TRN_POST_Capture_Multiple","TRN_POST_Authorize","TRN_POST_Split","VER_POST_Verify","ACC_GET_Single","TRN_POST_Refund","TRN_POST_Adjust","TRN_GET_Single","AUT_POST_Results","APP_POST_Search_PFCValidate","TRN_POST_Hold","TRN_POST_Initiate","TRN_POST_Refund_Standalone","AUT_GET_List","AUT_GET_Single","APP_GET_Single","ACT_POST_Auto_Action","TRN_POST_Release","AUT_POST_Initiate","AUT_POST_Check_Availability","DEV_POST_Sync","ACT_POST_Multiple","CCS_POST_DCC","PFC_GET_List","BAT_POST_Close","TRN_POST_Reverse","TRN_POST_Confirm","TRN_POST_Capture","PFC_GET_Single","ACT_GET_Single","TRN_POST_Force","TRN_GET_List","ACT_GET_List"]},{"id":"TKA_b3a46f0f351f43cfad20acf5c32fea50","name":"tokenization","permissions":["PMT_POST_Create_Single","PYR_GET_Single","APP_GET_List","PMT_POST_Detokenize","PMT_POST_Search","ACT_GET_Single_Logs","APP_PATCH_Edit","ACC_GET_List","APP_POST_Create","ACC_GET_Single_Platform","GET_Single","PYR_GET_List","ACC_GET_Single","APP_POST_Search_PFCValidate","APP_GET_Single_Key","ACT_POST_Auto_Action","APP_GET_Single","PMT_GET_List","PMT_POST_Create","ACT_POST_Multiple","PMT_Delete","PFC_GET_List","PMT_GET_Single","PMT_PATCH_Edit","PYR_POST_Create","PFC_GET_Single","ACT_GET_Single","PYR_POST_Edit","ACT_GET_List"]},{"id":"DIA_d4f75884b1e54ae4a5e904155f629f26","name":"dispute_management","permissions":["GET_Single","DIS_POST_Challenge","ACT_POST_Multiple","ACC_GET_Single","DIS_POST_Accept","DIS_GET_Lists","ACT_GET_Single","ACT_GET_List","DIS_GET_Single","ACC_GET_List"]},{"id":"DAA_fabf29a777724d83998f6cc4747b7d9a","name":"settlement_reporting","permissions":["APP_GET_List","ACT_GET_Single_Logs","APP_PATCH_Edit","TRN_GET_List_Funded","ACC_GET_List","APP_POST_Create","ACC_GET_Single_Platform","GET_Single","DEP_GET_List","ACC_GET_Single","APP_POST_Search_PFCValidate","RPT_GET_List","DIS_GET_List_Funded","APP_GET_Single_Key","DIS_GET_Single_Funded","FND_GET_List","ACT_POST_Auto_Action","APP_GET_Single","ACT_POST_Multiple","TRN_GET_Single_Funded","PFC_GET_List","RPT_GET_Monthly_Fees_List","TRN_GET_List_Funded_Fees","PFC_GET_Single","ACT_GET_Single","DEP_GET_Single","ACT_GET_List"]},{"id":"MMA_0c4672f85d13450ba5655df2ffa30cbc","name":"my_merchants","permissions":["APP_GET_List","ACT_GET_Single_Logs","ACC_GET_List","MER_POST_Create","MER_ACT_GET_Single_Logs","MER_HLD","ACC_GET_Single","MER_TRN","MER_PFC","MER_LNK","ACT_POST_Auto_Action","MER_TRF","MER_ACT_POST_Multiple","ACT_POST_Multiple","MER_AUT","MER_GET_List","MER_GET_Single","MER_ACC_POST_Create","PFC_GET_Single","MER_DOC","MER_ACT","MER_CCS","MER_TRN_GET_Platform_References","MER_BIN","ACC_GET_Single_Platform","MER_PMT_POST_Detokenize","MER_VER","MER_APP","GET_Single","MER_RAS","MER_ACC_PATCH_Edit","MER_APP_GET_Single_Key","MER_FND","MER_REL","ADD_GET_List","MER_PMT","MER_BAT","MER_DEV","APP_GET_Single_Key","MER_INS","MER_ACC_GET_Single_Platform","APP_GET_Single","MER_ACC","MER_TRN_POST_Force","PFC_GET_List","MER_TRN_POST_Refund_Standalone","PFC_PATCH_Edit","ACT_GET_Single","MER_PATCH_Edit","ACT_GET_List"]},{"id":"RAA_972cdb3eea37429786ae3afc0181d457","name":"EOS_RiskAssessment","permissions":["APP_POST_Search_PFCValidate","GET_Single","ACC_GET_Single","ACT_POST_Auto_Action","RAS_POST_Create","ACC_GET_List"]},{"id":"RAA_345a9023c0824a4893ba44715af29337","name":"risk_assessment1","permissions":["GET_Single","APP_POST_Search_PFCValidate","PFC_GET_List","ACC_GET_Single","PFC_GET_Single","RAS_POST_Create","ACC_GET_List"]}]
+                },
+                "app_id" : "Bbxfi9G3DLWikIHUJYcIQ2BsjNFCWR45",
+                "app_name" : "rotowash2",
+                "time_created" : "2025-03-18T12:01:07.097Z",
+                "seconds_to_expire" : 86399,
+                "email" : "sudhanshu.wdev@gmail.com"
+            }
+        
+[2025-03-18 12:01:07.354726] [info] Response END
+[2025-03-18 12:01:07.354734] [info] Request/Response END
+[2025-03-18 12:01:07.354768] [info] =============================================
+[2025-03-18 12:01:07.358999] [info] Request/Response START
+[2025-03-18 12:01:07.359057] [info] Request START
+[2025-03-18 12:01:07.359072] [info] Request verb: POST
+[2025-03-18 12:01:07.359086] [info] Request endpoint: https://apis.sandbox.globalpay.com/ucp/transactions
+[2025-03-18 12:01:07.359098] [info] Request headers: 
+    0: 'x-gp-platform: wordpress;version=6.7.1;woocommerce;version=9.7.1'
+    1: 'x-gp-extension: globalpayments-woocommerce;version=1.12.1'
+    2: 'X-GP-Version: 2021-03-22'
+    3: 'Accept: application/json'
+    4: 'Accept-Encoding: gzip'
+    5: 'x-gp-sdk: php;version=8.0.1'
+    6: 'Content-Type: application/json'
+    7: 'Content-Length: 310'
+    8: 'Authorization: Bearer 5gWcSVih8LpHpRfLqytwlPydQgRH'
+[2025-03-18 12:01:07.359144] [info] Request body: {"account_name":"Rotowas","channel":"CNP","country":"GB","type":"SALE","capture_mode":"AUTO","amount":"188880","currency":"GBP","reference":"0d94adf3-a48d-4000-8333-8721fee29bcc","order":{"reference":"10177"},"payment_method":{"id":"PMT_0043e9e6-594d-447c-b1cd-e828569088d5","entry_mode":"ECOM","name":"Test"}}
+[2025-03-18 12:01:07.359158] [info] REQUEST END
+[2025-03-18 12:01:08.085086] [info] Response START
+[2025-03-18 12:01:08.085166] [info] Status code: 403
+[2025-03-18 12:01:08.085202] [info] Response body: 
+            {
+               "error_code":"ACTION_NOT_AUTHORIZED",
+               "detailed_error_code":"40003",
+               "detailed_error_description":"Access token and merchant info do not match"
+            }
+            
+[2025-03-18 12:01:08.085216] [info] Response END
+[2025-03-18 12:01:08.085230] [info] Request/Response END
+[2025-03-18 12:01:08.085242] [info] =============================================
+[2025-03-18 12:01:08.086920] [info] Exception START
+[2025-03-18 12:01:08.086970] [info] Response headers: 
+    0: 'HTTP/1.1 403 Forbidden
+    Date: Tue, 18 Mar 2025 12:01:08 GMT
+    Content-Type: application/json
+    Transfer-Encoding: chunked
+    Connection: keep-alive
+    Accept: application/json
+    X-GP-Version: 2021-03-22
+    X-GP-Idempotency: 
+    x_global_transaction_id: rrt-0bcbb017-f79a-4fb6-975d-4466570bafb1t7bn8
+    x_global_transaction_id_source: gp-apigee
+    Cache-Control: no-cache, no-store, must-revalidate
+    X-Content-Type-Options: nosniff
+    Access-Control-Allow-Origin: 
+    Access-Control-Allow-Headers: origin, apikey, apienv, authorization, Authorization, x-requested-with, accept, content-type, username, x-gp-version,x-gp-library,X-GP-Idempotency,x-gp-idempotency,X-GP-IDEMPOTENCY
+    Access-Control-Max-Age: 3628800
+    Access-Control-Allow-Methods: GET, PUT, POST, DELETE, PATCH, OPTIONS
+    Access-Control-Allow-Credentials: true
+    Pragma: no-cache
+    Content-Encoding: gzip
+    Strict-Transport-Security: max-age=31536000; includeSubDomains
+    
+    '
+[2025-03-18 12:01:08.087008] [info] Error occurred while communicating with the gateway
+[2025-03-18 12:01:08.087023] [info] Exception type: GlobalPayments\Api\Entities\Exceptions\GatewayException
+[2025-03-18 12:01:08.087038] [info] Exception message: Status Code: ACTION_NOT_AUTHORIZED - Access token and merchant info do not match
+[2025-03-18 12:01:08.087053] [info] Exception END
+[2025-03-18 12:01:08.087076] [info] =============================================
+[2025-03-18 12:04:22.128127] [info] Request/Response START
+[2025-03-18 12:04:22.128257] [info] Request START
+[2025-03-18 12:04:22.128276] [info] Request verb: POST
+[2025-03-18 12:04:22.128289] [info] Request endpoint: https://apis.sandbox.globalpay.com/ucp/accesstoken
+[2025-03-18 12:04:22.128303] [info] Request headers: 
+    0: 'x-gp-platform: wordpress;version=6.7.1;woocommerce;version=9.7.1'
+    1: 'x-gp-extension: globalpayments-woocommerce;version=1.12.1'
+    2: 'X-GP-Version: 2021-03-22'
+    3: 'Accept: application/json'
+    4: 'Accept-Encoding: gzip'
+    5: 'x-gp-sdk: php;version=8.0.1'
+    6: 'Content-Type: application/json'
+    7: 'Content-Length: 296'
+[2025-03-18 12:04:22.128458] [info] Request body: {"app_id":"Bbxfi9G3DLWikIHUJYcIQ2BsjNFCWR45","nonce":"2025-03-18T12:04:22+00:00","secret":"b10d08d3b183a726fafb42960f3ffcc22c5d71c9e473764a96f71f512fdf347aadef6e1669bbeb0ab26d511743b8ae2700c6b3e222c5c945480186e1f29d094f","grant_type":"client_credentials","permissions":["PMT_POST_Create_Single"]}
+[2025-03-18 12:04:22.128498] [info] REQUEST END
+[2025-03-18 12:04:23.438452] [info] Response START
+[2025-03-18 12:04:23.438520] [info] Status code: 200
+[2025-03-18 12:04:23.438621] [info] Response body: 
+            {
+                "token" : "lAe6ZnX4a6Z32Uh3Oa6R5dwdPKlC",
+                "type" : "Bearer",
+                "scope" : {
+                "merchant_id":"MER_7e3e2c7df34f42819b3edee31022ee3f",
+                "merchant_name":"Sandbox_merchant_3",
+                "accounts":[{"id":"TKA_b3a46f0f351f43cfad20acf5c32fea50","name":"tokenization","permissions":["PMT_POST_Create_Single"]}]
+                },
+                "app_id" : "Bbxfi9G3DLWikIHUJYcIQ2BsjNFCWR45",
+                "app_name" : "rotowash2",
+                "time_created" : "2025-03-18T12:04:22.487Z",
+                "seconds_to_expire" : 86399,
+                "email" : "sudhanshu.wdev@gmail.com"
+            }
+        
+[2025-03-18 12:04:23.438638] [info] Response END
+[2025-03-18 12:04:23.438652] [info] Request/Response END
+[2025-03-18 12:04:23.438664] [info] =============================================
